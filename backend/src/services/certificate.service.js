@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { Prisma } from "@prisma/client";
 import { HttpError } from "../lib/http-error.js";
 import { prisma } from "../lib/prisma.js";
 
@@ -54,21 +55,34 @@ export async function issueCertificateForEnrollment(enrollmentId) {
   const finalGrade = enrollment.courseProgress?.finalGrade ?? 100;
   const completionDate = enrollment.courseProgress?.completedAt ?? enrollment.completedAt ?? new Date();
 
-  return prisma.certificate.upsert({
-    where: { enrollmentId },
-    update: {},
-    create: {
-      enrollmentId,
-      studentId: enrollment.studentId,
-      courseId: enrollment.courseId,
-      organizationId: enrollment.organizationId,
-      certificateId: `CERT-${crypto.randomBytes(6).toString("hex").toUpperCase()}`,
-      studentName: `${enrollment.student.firstName} ${enrollment.student.lastName}`,
-      courseName: enrollment.course.title,
-      institutionName,
-      completionDate,
-      finalGrade,
-      templateSnapshot
+  try {
+    return await prisma.certificate.upsert({
+      where: { enrollmentId },
+      update: {},
+      create: {
+        enrollmentId,
+        studentId: enrollment.studentId,
+        courseId: enrollment.courseId,
+        organizationId: enrollment.organizationId,
+        certificateId: `CERT-${crypto.randomBytes(6).toString("hex").toUpperCase()}`,
+        studentName: `${enrollment.student.firstName} ${enrollment.student.lastName}`,
+        courseName: enrollment.course.title,
+        institutionName,
+        completionDate,
+        finalGrade,
+        templateSnapshot
+      }
+    });
+  } catch (error) {
+    if (!(error instanceof Prisma.PrismaClientKnownRequestError) || error.code !== "P2002") {
+      throw error;
     }
-  });
+
+    const certificate = await prisma.certificate.findUnique({ where: { enrollmentId } });
+    if (!certificate) throw error;
+    if (certificate.revokedAt) {
+      throw new HttpError(409, "Este certificado fue revocado. Contacta a la administración");
+    }
+    return certificate;
+  }
 }
