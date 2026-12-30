@@ -93,7 +93,16 @@ function formFromActivity(activity, preserveSingleType = false) {
     };
   }
   const form = emptyForm(activity.type);
-  const content = activity.content && typeof activity.content === "object" ? activity.content : {};
+  let content = {};
+  if (typeof activity.content === "object" && activity.content !== null) {
+    content = activity.content;
+  } else if (typeof activity.content === "string") {
+    try {
+      content = JSON.parse(activity.content);
+    } catch {
+      content = {};
+    }
+  }
   if (activity.type === "COMPOSITE") {
     return {
       ...form,
