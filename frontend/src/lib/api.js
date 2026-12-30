@@ -29,8 +29,10 @@ export async function api(path, options = {}) {
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
   let response;
   try {
+    const method = String(options.method ?? "GET").toUpperCase();
     response = await fetch(`${API_URL}${normalizedPath}`, {
       credentials: "include",
+      cache: method === "GET" ? "no-store" : "default",
       headers: {
         "Content-Type": "application/json",
         ...options.headers

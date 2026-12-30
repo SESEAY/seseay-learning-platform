@@ -5,7 +5,7 @@ import { spanishValidationMessage } from "../../frontend/src/lib/spanish-validat
 import { difficultyLabel } from "../../frontend/src/lib/labels.js";
 
 const mail = vi.hoisted(() => ({ sendMail: vi.fn(async () => ({})) }));
-vi.mock("../../backend/node_modules/nodemailer/lib/nodemailer.js", () => ({ default: { createTransport: () => mail } }));
+vi.mock("../../backend/node_modules/nodemailer/dist/esm/nodemailer.js", () => ({ default: { createTransport: () => mail } }));
 vi.mock("../../backend/src/config/env.js", () => ({ env: { CLIENT_URL: "http://localhost:3000", SMTP_HOST: "mailpit", SMTP_PORT: 1025, SMTP_FROM: "plataforma@example.test" } }));
 import { sendInvitationEmail, sendPasswordResetEmail } from "../../backend/src/services/email.service.js";
 

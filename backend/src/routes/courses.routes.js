@@ -4,6 +4,7 @@ import { z } from "zod";
 import { asyncHandler } from "../lib/async-handler.js";
 import { HttpError } from "../lib/http-error.js";
 import { prisma } from "../lib/prisma.js";
+import { Prisma } from "@prisma/client";
 import { COURSE_EDITOR_ROLES, ROLES } from "../lib/roles.js";
 import { requireAuth } from "../middleware/auth.js";
 import { allowRoles } from "../middleware/roles.js";
@@ -39,7 +40,8 @@ const courseSchema = z.object({
   accessType: z.enum(accessTypes).optional(),
   accessRoleId: optionalNullableUuid,
   accessOrganizationId: optionalNullableUuid,
-  accessUserIds: z.array(z.string().uuid()).max(500).optional()
+  accessUserIds: z.array(z.string().uuid()).max(500).optional(),
+  allowDuplicateTitle: z.boolean().optional().default(false)
 });
 
 async function resolveAudience(input, user) {
@@ -98,6 +100,24 @@ function slugify(value) {
     .trim()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+}
+
+async function getAvailableCourseSlug(title) {
+  const baseSlug = slugify(title);
+  if (!baseSlug) throw new HttpError(400, "El título debe incluir caracteres alfanuméricos");
+
+  let suffix = 1;
+  while (suffix <= 1000) {
+    const candidate = suffix === 1 ? baseSlug : `${baseSlug}-${suffix}`;
+    const existing = await prisma.course.findUnique({
+      where: { slug: candidate },
+      select: { id: true }
+    });
+    if (!existing) return candidate;
+    suffix += 1;
+  }
+
+  throw new HttpError(409, "No hay un identificador disponible para este título");
 }
 
 async function validateCertificateTemplate(templateId, user) {
@@ -289,6 +309,20 @@ router.post(
     if (req.body.status === "PUBLISHED") {
       throw new HttpError(400, "Crea el curso como borrador y agrega actividades antes de publicarlo");
     }
+    const duplicate = await prisma.course.findFirst({
+      where: {
+        title: { equals: req.body.title, mode: "insensitive" },
+        ...courseScope(req.user)
+      },
+      select: { id: true, title: true }
+    });
+    if (duplicate && !req.body.allowDuplicateTitle) {
+      throw new HttpError(
+        409,
+        `Ya existe un curso con el nombre “${duplicate.title}”. Confirma si deseas crear uno de todos modos.`,
+        { duplicateTitle: true }
+      );
+    }
     const instructorId =
       scopeFor(req.user) === "OWN" ? req.user.id : req.body.instructorId ?? req.user.id;
     const organizationId =
@@ -302,25 +336,42 @@ router.post(
       accessRoleId: _accessRoleId,
       accessOrganizationId: _accessOrganizationId,
       accessUserIds: _accessUserIds,
+      allowDuplicateTitle: _allowDuplicateTitle,
       ...courseData
     } = req.body;
-    const baseSlug = slugify(req.body.title);
-    const count = await prisma.course.count({ where: { slug: { startsWith: baseSlug } } });
-    const course = await prisma.course.create({
-      data: {
-        ...courseData,
-        slug: count ? `${baseSlug}-${count + 1}` : baseSlug,
-        instructorId,
-        organizationId,
-        certificateEnabled: Boolean(req.body.certificateTemplateId),
-        accessType: audience.accessType,
-        accessRoleId: audience.accessRoleId,
-        accessOrganizationId: audience.accessOrganizationId,
-        accessUsers: {
-          create: audience.accessUserIds.map((userId) => ({ userId }))
+    let course;
+    for (let attempt = 0; attempt < 10; attempt += 1) {
+      const slug = await getAvailableCourseSlug(req.body.title);
+      try {
+        course = await prisma.course.create({
+          data: {
+            ...courseData,
+            slug,
+            instructorId,
+            organizationId,
+            certificateEnabled: Boolean(req.body.certificateTemplateId),
+            accessType: audience.accessType,
+            accessRoleId: audience.accessRoleId,
+            accessOrganizationId: audience.accessOrganizationId,
+            accessUsers: {
+              create: audience.accessUserIds.map((userId) => ({ userId }))
+            }
+          }
+        });
+        break;
+      } catch (error) {
+        if (
+          error instanceof Prisma.PrismaClientKnownRequestError &&
+          error.code === "P2002"
+        ) {
+          continue;
         }
+        throw error;
       }
-    });
+    }
+    if (!course) {
+      throw new HttpError(409, "No se pudo asignar un identificador único al curso");
+    }
     res.status(201).json({ data: course });
   })
 );
@@ -381,6 +432,7 @@ router.patch(
       accessRoleId: _accessRoleId,
       accessOrganizationId: _accessOrganizationId,
       accessUserIds: _accessUserIds,
+      allowDuplicateTitle: _allowDuplicateTitle,
       ...courseData
     } = req.body;
     res.json({

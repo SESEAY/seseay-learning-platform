@@ -80,7 +80,15 @@ export default function CourseBuilderPage() {
     return result.data;
   }, [id]);
 
-  useEffect(() => { loadCourse().catch(failure => setError(errorMessage(failure))); }, [loadCourse]);
+  useEffect(() => {
+    setCourse(null);
+    setMetadata(null);
+    setBaseline(null);
+    setComposer(null);
+    setError("");
+    setSuccess("");
+    loadCourse().catch(failure => setError(errorMessage(failure)));
+  }, [id, loadCourse]);
   useEffect(() => {
     if (!showSettings) return;
     const timer = setTimeout(() => Promise.all([can(user, "courses.edit") ? api(`/courses/audience-options?page=${audiencePage}&limit=20&search=${encodeURIComponent(audienceSearch)}`) : Promise.resolve({ data: { roles: [], organizations: [], users: [] } }), canViewTemplates ? api("/certificates/templates") : Promise.resolve({ data: [] })])
@@ -287,7 +295,15 @@ function BlockCard({
                 <div key={activity.id}>
                   {composer?.activity?.id === activity.id ? (
                     <div id="active-content-editor">
-                      <ActivityComposer key={activity.id} topicId={topic.id} type={activity.type} activity={activity} onSaved={() => onActivitySaved(activity)} onCancel={onCancelComposer} onError={onError} />
+                      <ActivityComposer
+                        key={`${composer.activity.id}-${JSON.stringify(composer.activity.content ?? {})}-${composer.activity.updatedAt ?? ""}`}
+                        topicId={topic.id}
+                        type={composer.activity.type}
+                        activity={composer.activity}
+                        onSaved={() => onActivitySaved(composer.activity)}
+                        onCancel={onCancelComposer}
+                        onError={onError}
+                      />
                     </div>
                   ) : (
                     <ActivityRow activity={activity} index={activityIndex} onEdit={() => onEditActivity(topic.id, activity)} onRemove={() => onRemoveActivity(activity)} />

@@ -20,7 +20,7 @@ import {
   Video,
   X
 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api } from "../../lib/api.js";
 import { ContentTypeModal } from "./ActivityComposer.jsx";
 import { CONTENT_TYPES } from "./activityTypes.js";
@@ -77,7 +77,7 @@ function emptyModule(type) {
   return { ...emptyForm(type), id: moduleId(), title: "" };
 }
 
-function formFromActivity(activity, preserveSingleType = false) {
+export function formFromActivity(activity, preserveSingleType = false) {
   if (!preserveSingleType && activity.type !== "COMPOSITE" && MODULAR_TYPES.some((item) => item.type === activity.type)) {
     const module = {
       ...formFromActivity(activity, true),
@@ -93,14 +93,23 @@ function formFromActivity(activity, preserveSingleType = false) {
     };
   }
   const form = emptyForm(activity.type);
-  const content = activity.content ?? {};
+  let content = {};
+  if (typeof activity.content === "object" && activity.content !== null) {
+    content = activity.content;
+  } else if (typeof activity.content === "string") {
+    try {
+      content = JSON.parse(activity.content);
+    } catch {
+      content = {};
+    }
+  }
   if (activity.type === "COMPOSITE") {
     return {
       ...form,
       title: activity.title ?? "",
       instructions: activity.instructions ?? "",
       maxAttempts: activity.maxAttempts ?? 1,
-      modules: (content.modules ?? []).map(formFromModule)
+      modules: (Array.isArray(content.modules) ? content.modules : []).map(formFromModule)
     };
   }
   return {
@@ -137,12 +146,17 @@ function formFromActivity(activity, preserveSingleType = false) {
 }
 
 function formFromModule(module) {
+  const content = module.content && typeof module.content === "object"
+    ? module.content
+    : module.body !== undefined
+      ? { body: module.body }
+      : module;
   return {
     ...formFromActivity({
       type: module.type,
       title: module.title ?? "",
       instructions: "",
-      content: module.content,
+      content,
       minimumReadSeconds: module.minimumReadSeconds,
       minimumWatchPercent: module.minimumWatchPercent
     }, true),
@@ -219,11 +233,17 @@ function isScored(type) {
 export default function StudentActivityEditor({ topicId, type, initialModuleType, activity, onSaved, onCancel, onError }) {
   const [form, setForm] = useState(() => activity ? formFromActivity(activity) : emptyForm(type, initialModuleType));
   const [baseline, setBaseline] = useState(() => JSON.stringify(form));
+  const [saving, setSaving] = useState(false);
+  const [activeItem, setActiveItem] = useState(0);
+  useEffect(() => {
+    const nextForm = activity ? formFromActivity(activity) : emptyForm(type, initialModuleType);
+    setForm(nextForm);
+    setBaseline(JSON.stringify(nextForm));
+    setActiveItem(0);
+  }, [activity, initialModuleType, topicId, type]);
   const confirmDiscard = useUnsavedChanges(JSON.stringify(form) !== baseline);
   const cancel = () => { if (!saving && confirmDiscard()) onCancel(); };
   const dialogRef = useDialog(true, cancel);
-  const [saving, setSaving] = useState(false);
-  const [activeItem, setActiveItem] = useState(0);
   const definition = getDefinition(form.type);
   const Icon = definition.icon;
 

@@ -25,7 +25,12 @@ app.use(cookieParser());
 app.use(morgan(env.NODE_ENV === "production" ? "combined" : "dev"));
 
 app.get("/health", (_req, res) => {
-  res.json({ status: "ok", service: "integrity-learning-api" });
+  res.json({
+    status: "ok",
+    service: "integrity-learning-api",
+    commit: process.env.RAILWAY_GIT_COMMIT_SHA || process.env.GIT_COMMIT_SHA || null,
+    duplicateCourseCreation: "available"
+  });
 });
 
 app.use("/api", apiRouter);

@@ -56,8 +56,44 @@ export default function InstructorDashboardPage() {
   async function createCourse(event) {
     event.preventDefault();
     setError("");
+
+    const payload = {
+      ...form,
+      certificateTemplateId: form.certificateTemplateId || null,
+      certificateEnabled: Boolean(form.certificateTemplateId)
+    };
+
+    const createConfirmedCourse = async (allowDuplicateTitle) => api("/courses", {
+      method: "POST",
+      body: JSON.stringify({ ...payload, allowDuplicateTitle })
+    });
+
     try {
-      await api("/courses", { method: "POST", body: JSON.stringify({ ...form, certificateTemplateId: form.certificateTemplateId || null, certificateEnabled: Boolean(form.certificateTemplateId) }) });
+      const duplicateCheck = await api(`/courses?page=1&limit=100&search=${encodeURIComponent(form.title)}`);
+      const normalizedTitle = form.title.trim().toLocaleLowerCase("es-MX");
+      const duplicate = duplicateCheck.data?.find((course) =>
+        course.title.trim().toLocaleLowerCase("es-MX") === normalizedTitle
+      );
+      if (duplicate) {
+        if (!window.confirm(`Ya existe un curso con el nombre “${duplicate.title}”.\n\n¿Deseas crear otro curso de todos modos?`)) {
+          return;
+        }
+        await createConfirmedCourse(true);
+      } else {
+        try {
+          await createConfirmedCourse(false);
+        } catch (requestError) {
+          const duplicateConflict =
+            requestError.status === 409 &&
+            (requestError.details?.duplicateTitle ||
+              requestError.message === "Ya existe un registro con ese valor");
+          if (!duplicateConflict) throw requestError;
+          if (!window.confirm("Ya existe un curso con el mismo nombre o identificador.\n\n¿Deseas crear otro curso de todos modos?")) {
+            return;
+          }
+          await createConfirmedCourse(true);
+        }
+      }
       setForm(initialCourse);
       setShowForm(false);
       load();
