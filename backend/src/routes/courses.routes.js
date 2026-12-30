@@ -4,6 +4,7 @@ import { z } from "zod";
 import { asyncHandler } from "../lib/async-handler.js";
 import { HttpError } from "../lib/http-error.js";
 import { prisma } from "../lib/prisma.js";
+import { Prisma } from "@prisma/client";
 import { COURSE_EDITOR_ROLES, ROLES } from "../lib/roles.js";
 import { requireAuth } from "../middleware/auth.js";
 import { allowRoles } from "../middleware/roles.js";
@@ -338,22 +339,39 @@ router.post(
       allowDuplicateTitle: _allowDuplicateTitle,
       ...courseData
     } = req.body;
-    const slug = await getAvailableCourseSlug(req.body.title);
-    const course = await prisma.course.create({
-      data: {
-        ...courseData,
-        slug,
-        instructorId,
-        organizationId,
-        certificateEnabled: Boolean(req.body.certificateTemplateId),
-        accessType: audience.accessType,
-        accessRoleId: audience.accessRoleId,
-        accessOrganizationId: audience.accessOrganizationId,
-        accessUsers: {
-          create: audience.accessUserIds.map((userId) => ({ userId }))
+    let course;
+    for (let attempt = 0; attempt < 10; attempt += 1) {
+      const slug = await getAvailableCourseSlug(req.body.title);
+      try {
+        course = await prisma.course.create({
+          data: {
+            ...courseData,
+            slug,
+            instructorId,
+            organizationId,
+            certificateEnabled: Boolean(req.body.certificateTemplateId),
+            accessType: audience.accessType,
+            accessRoleId: audience.accessRoleId,
+            accessOrganizationId: audience.accessOrganizationId,
+            accessUsers: {
+              create: audience.accessUserIds.map((userId) => ({ userId }))
+            }
+          }
+        });
+        break;
+      } catch (error) {
+        if (
+          error instanceof Prisma.PrismaClientKnownRequestError &&
+          error.code === "P2002"
+        ) {
+          continue;
         }
+        throw error;
       }
-    });
+    }
+    if (!course) {
+      throw new HttpError(409, "No se pudo asignar un identificador único al curso");
+    }
     res.status(201).json({ data: course });
   })
 );
@@ -414,6 +432,7 @@ router.patch(
       accessRoleId: _accessRoleId,
       accessOrganizationId: _accessOrganizationId,
       accessUserIds: _accessUserIds,
+      allowDuplicateTitle: _allowDuplicateTitle,
       ...courseData
     } = req.body;
     res.json({
