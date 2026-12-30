@@ -80,7 +80,15 @@ export default function CourseBuilderPage() {
     return result.data;
   }, [id]);
 
-  useEffect(() => { loadCourse().catch(failure => setError(errorMessage(failure))); }, [loadCourse]);
+  useEffect(() => {
+    setCourse(null);
+    setMetadata(null);
+    setBaseline(null);
+    setComposer(null);
+    setError("");
+    setSuccess("");
+    loadCourse().catch(failure => setError(errorMessage(failure)));
+  }, [id, loadCourse]);
   useEffect(() => {
     if (!showSettings) return;
     const timer = setTimeout(() => Promise.all([can(user, "courses.edit") ? api(`/courses/audience-options?page=${audiencePage}&limit=20&search=${encodeURIComponent(audienceSearch)}`) : Promise.resolve({ data: { roles: [], organizations: [], users: [] } }), canViewTemplates ? api("/certificates/templates") : Promise.resolve({ data: [] })])

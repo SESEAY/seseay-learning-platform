@@ -20,7 +20,7 @@ import {
   Video,
   X
 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api } from "../../lib/api.js";
 import { ContentTypeModal } from "./ActivityComposer.jsx";
 import { CONTENT_TYPES } from "./activityTypes.js";
@@ -219,11 +219,17 @@ function isScored(type) {
 export default function StudentActivityEditor({ topicId, type, initialModuleType, activity, onSaved, onCancel, onError }) {
   const [form, setForm] = useState(() => activity ? formFromActivity(activity) : emptyForm(type, initialModuleType));
   const [baseline, setBaseline] = useState(() => JSON.stringify(form));
+  const [saving, setSaving] = useState(false);
+  const [activeItem, setActiveItem] = useState(0);
+  useEffect(() => {
+    const nextForm = activity ? formFromActivity(activity) : emptyForm(type, initialModuleType);
+    setForm(nextForm);
+    setBaseline(JSON.stringify(nextForm));
+    setActiveItem(0);
+  }, [activity, initialModuleType, topicId, type]);
   const confirmDiscard = useUnsavedChanges(JSON.stringify(form) !== baseline);
   const cancel = () => { if (!saving && confirmDiscard()) onCancel(); };
   const dialogRef = useDialog(true, cancel);
-  const [saving, setSaving] = useState(false);
-  const [activeItem, setActiveItem] = useState(0);
   const definition = getDefinition(form.type);
   const Icon = definition.icon;
 
