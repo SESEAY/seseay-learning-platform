@@ -93,14 +93,14 @@ function formFromActivity(activity, preserveSingleType = false) {
     };
   }
   const form = emptyForm(activity.type);
-  const content = activity.content ?? {};
+  const content = activity.content && typeof activity.content === "object" ? activity.content : {};
   if (activity.type === "COMPOSITE") {
     return {
       ...form,
       title: activity.title ?? "",
       instructions: activity.instructions ?? "",
       maxAttempts: activity.maxAttempts ?? 1,
-      modules: (content.modules ?? []).map(formFromModule)
+      modules: (Array.isArray(content.modules) ? content.modules : []).map(formFromModule)
     };
   }
   return {
@@ -137,12 +137,17 @@ function formFromActivity(activity, preserveSingleType = false) {
 }
 
 function formFromModule(module) {
+  const content = module.content && typeof module.content === "object"
+    ? module.content
+    : module.body !== undefined
+      ? { body: module.body }
+      : module;
   return {
     ...formFromActivity({
       type: module.type,
       title: module.title ?? "",
       instructions: "",
-      content: module.content,
+      content,
       minimumReadSeconds: module.minimumReadSeconds,
       minimumWatchPercent: module.minimumWatchPercent
     }, true),
