@@ -57,7 +57,36 @@ export default function InstructorDashboardPage() {
     event.preventDefault();
     setError("");
     try {
-      await api("/courses", { method: "POST", body: JSON.stringify({ ...form, certificateTemplateId: form.certificateTemplateId || null, certificateEnabled: Boolean(form.certificateTemplateId) }) });
+      let allowDuplicateTitle = false;
+      try {
+        await api("/courses", {
+          method: "POST",
+          body: JSON.stringify({
+            ...form,
+            certificateTemplateId: form.certificateTemplateId || null,
+            certificateEnabled: Boolean(form.certificateTemplateId),
+            allowDuplicateTitle
+          })
+        });
+      } catch (requestError) {
+        if (requestError.status === 409 && requestError.details?.duplicateTitle) {
+          if (!window.confirm(`${requestError.message}\n\n¿Deseas crear el curso de todos modos?`)) {
+            return;
+          }
+          allowDuplicateTitle = true;
+          await api("/courses", {
+            method: "POST",
+            body: JSON.stringify({
+              ...form,
+              certificateTemplateId: form.certificateTemplateId || null,
+              certificateEnabled: Boolean(form.certificateTemplateId),
+              allowDuplicateTitle
+            })
+          });
+        } else {
+          throw requestError;
+        }
+      }
       setForm(initialCourse);
       setShowForm(false);
       load();
