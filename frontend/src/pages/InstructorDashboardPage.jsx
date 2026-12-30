@@ -58,42 +58,26 @@ export default function InstructorDashboardPage() {
     setError("");
     try {
       let allowDuplicateTitle = false;
-      try {
-        await api("/courses", {
-          method: "POST",
-          body: JSON.stringify({
-            ...form,
-            certificateTemplateId: form.certificateTemplateId || null,
-            certificateEnabled: Boolean(form.certificateTemplateId),
-            allowDuplicateTitle
-          })
-        });
-      } catch (requestError) {
-        const duplicateTitleConflict =
-          requestError.status === 409 &&
-          (requestError.details?.duplicateTitle ||
-            requestError.message === "Ya existe un registro con ese valor");
-        if (duplicateTitleConflict) {
-          const confirmationMessage = requestError.details?.duplicateTitle
-            ? `${requestError.message}\n\n¿Deseas crear el curso de todos modos?`
-            : `Ya existe un curso con el mismo nombre o identificador.\n\n¿Deseas crear otro curso de todos modos?`;
-          if (!window.confirm(confirmationMessage)) {
-            return;
-          }
-          allowDuplicateTitle = true;
-          await api("/courses", {
-            method: "POST",
-            body: JSON.stringify({
-              ...form,
-              certificateTemplateId: form.certificateTemplateId || null,
-              certificateEnabled: Boolean(form.certificateTemplateId),
-              allowDuplicateTitle
-            })
-          });
-        } else {
-          throw requestError;
+      const duplicateCheck = await api(`/courses?page=1&limit=100&search=${encodeURIComponent(form.title)}`);
+      const normalizedTitle = form.title.trim().toLocaleLowerCase("es-MX");
+      const duplicate = duplicateCheck.data?.find((course) =>
+        course.title.trim().toLocaleLowerCase("es-MX") === normalizedTitle
+      );
+      if (duplicate) {
+        if (!window.confirm(`Ya existe un curso con el nombre “${duplicate.title}”.\n\n¿Deseas crear otro curso de todos modos?`)) {
+          return;
         }
+        allowDuplicateTitle = true;
       }
+      await api("/courses", {
+        method: "POST",
+        body: JSON.stringify({
+          ...form,
+          certificateTemplateId: form.certificateTemplateId || null,
+          certificateEnabled: Boolean(form.certificateTemplateId),
+          allowDuplicateTitle
+        })
+      });
       setForm(initialCourse);
       setShowForm(false);
       load();
