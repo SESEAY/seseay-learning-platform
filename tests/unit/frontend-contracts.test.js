@@ -15,7 +15,8 @@ it("envía la cookie de sesión a la API y resuelve recursos de la misma instanc
   const { api, assetUrl } = await import("../../frontend/src/lib/api.js");
   await expect(api("settings/public")).resolves.toEqual({ data: "ok" });
   expect(fetch).toHaveBeenCalledWith("https://test.example/api/settings/public", expect.objectContaining({
-    credentials: "include"
+    credentials: "include",
+    cache: "no-store"
   }));
   expect(assetUrl("/api/settings/assets/asset")).toBe("https://test.example/api/settings/assets/asset");
 });
