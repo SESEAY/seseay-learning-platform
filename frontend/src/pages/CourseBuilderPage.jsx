@@ -295,7 +295,15 @@ function BlockCard({
                 <div key={activity.id}>
                   {composer?.activity?.id === activity.id ? (
                     <div id="active-content-editor">
-                      <ActivityComposer key={`${activity.id}-${JSON.stringify(activity.content ?? {})}-${composer.activity?.updatedAt ?? ""}`} topicId={topic.id} type={activity.type} activity={activity} onSaved={() => onActivitySaved(activity)} onCancel={onCancelComposer} onError={onError} />
+                      <ActivityComposer
+                        key={`${composer.activity.id}-${JSON.stringify(composer.activity.content ?? {})}-${composer.activity.updatedAt ?? ""}`}
+                        topicId={topic.id}
+                        type={composer.activity.type}
+                        activity={composer.activity}
+                        onSaved={() => onActivitySaved(composer.activity)}
+                        onCancel={onCancelComposer}
+                        onError={onError}
+                      />
                     </div>
                   ) : (
                     <ActivityRow activity={activity} index={activityIndex} onEdit={() => onEditActivity(topic.id, activity)} onRemove={() => onRemoveActivity(activity)} />
