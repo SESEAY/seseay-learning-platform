@@ -69,8 +69,15 @@ export default function InstructorDashboardPage() {
           })
         });
       } catch (requestError) {
-        if (requestError.status === 409 && requestError.details?.duplicateTitle) {
-          if (!window.confirm(`${requestError.message}\n\n¿Deseas crear el curso de todos modos?`)) {
+        const duplicateTitleConflict =
+          requestError.status === 409 &&
+          (requestError.details?.duplicateTitle ||
+            requestError.message === "Ya existe un registro con ese valor");
+        if (duplicateTitleConflict) {
+          const confirmationMessage = requestError.details?.duplicateTitle
+            ? `${requestError.message}\n\n¿Deseas crear el curso de todos modos?`
+            : `Ya existe un curso con el mismo nombre o identificador.\n\n¿Deseas crear otro curso de todos modos?`;
+          if (!window.confirm(confirmationMessage)) {
             return;
           }
           allowDuplicateTitle = true;
