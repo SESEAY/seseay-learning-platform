@@ -1,0 +1,518 @@
+[
+  {
+    "method": "GET",
+    "url": "/api/activities",
+    "source": "backend/src/routes/activities.routes.js",
+    "line": 201
+  },
+  {
+    "method": "POST",
+    "url": "/api/activities",
+    "source": "backend/src/routes/activities.routes.js",
+    "line": 230
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/activities/:id",
+    "source": "backend/src/routes/activities.routes.js",
+    "line": 270
+  },
+  {
+    "method": "GET",
+    "url": "/api/activities/:id",
+    "source": "backend/src/routes/activities.routes.js",
+    "line": 216
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/activities/:id",
+    "source": "backend/src/routes/activities.routes.js",
+    "line": 246
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/change-password",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 257
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/forgot-password",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 180
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/login",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 119
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/logout",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 291
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/me",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 314
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/auth/me",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 318
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/register",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 59
+  },
+  {
+    "method": "POST",
+    "url": "/api/auth/reset-password",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 219
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/auth/sessions",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 351
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/sessions",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 332
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/auth/sessions/:id",
+    "source": "backend/src/routes/auth.routes.js",
+    "line": 369
+  },
+  {
+    "method": "GET",
+    "url": "/api/blocks",
+    "source": "backend/src/routes/blocks.routes.js",
+    "line": 22
+  },
+  {
+    "method": "POST",
+    "url": "/api/blocks",
+    "source": "backend/src/routes/blocks.routes.js",
+    "line": 51
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/blocks/:id",
+    "source": "backend/src/routes/blocks.routes.js",
+    "line": 79
+  },
+  {
+    "method": "GET",
+    "url": "/api/blocks/:id",
+    "source": "backend/src/routes/blocks.routes.js",
+    "line": 37
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/blocks/:id",
+    "source": "backend/src/routes/blocks.routes.js",
+    "line": 65
+  },
+  {
+    "method": "GET",
+    "url": "/api/certificates",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 159
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/certificates/:id",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 208
+  },
+  {
+    "method": "POST",
+    "url": "/api/certificates/enrollments/:id/claim",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 176
+  },
+  {
+    "method": "POST",
+    "url": "/api/certificates/enrollments/:id/issue",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 192
+  },
+  {
+    "method": "GET",
+    "url": "/api/certificates/templates",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 96
+  },
+  {
+    "method": "POST",
+    "url": "/api/certificates/templates",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 115
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/certificates/templates/:id",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 142
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/certificates/templates/:id",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 127
+  },
+  {
+    "method": "GET",
+    "url": "/api/certificates/templates/:id/image",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 110
+  },
+  {
+    "method": "GET",
+    "url": "/api/certificates/verify/:certificateId",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 65
+  },
+  {
+    "method": "GET",
+    "url": "/api/certificates/verify/:certificateId/image",
+    "source": "backend/src/routes/certificates.routes.js",
+    "line": 88
+  },
+  {
+    "method": "GET",
+    "url": "/api/courses",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 114
+  },
+  {
+    "method": "POST",
+    "url": "/api/courses",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 283
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/courses/:id",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 408
+  },
+  {
+    "method": "GET",
+    "url": "/api/courses/:id",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 229
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/courses/:id",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 328
+  },
+  {
+    "method": "GET",
+    "url": "/api/courses/audience-options",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 191
+  },
+  {
+    "method": "GET",
+    "url": "/api/courses/catalog",
+    "source": "backend/src/routes/courses.routes.js",
+    "line": 157
+  },
+  {
+    "method": "GET",
+    "url": "/api/enrollments",
+    "source": "backend/src/routes/enrollments.routes.js",
+    "line": 17
+  },
+  {
+    "method": "POST",
+    "url": "/api/enrollments",
+    "source": "backend/src/routes/enrollments.routes.js",
+    "line": 44
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/enrollments/:id",
+    "source": "backend/src/routes/enrollments.routes.js",
+    "line": 117
+  },
+  {
+    "method": "POST",
+    "url": "/api/enrollments/:id/reset-progress",
+    "source": "backend/src/routes/enrollments.routes.js",
+    "line": 69
+  },
+  {
+    "method": "GET",
+    "url": "/api/grades",
+    "source": "backend/src/routes/grades.routes.js",
+    "line": 21
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/grades/attempts/:id/review",
+    "source": "backend/src/routes/grades.routes.js",
+    "line": 96
+  },
+  {
+    "method": "GET",
+    "url": "/api/grades/overview",
+    "source": "backend/src/routes/grades.routes.js",
+    "line": 39
+  },
+  {
+    "method": "GET",
+    "url": "/api/grades/pending",
+    "source": "backend/src/routes/grades.routes.js",
+    "line": 73
+  },
+  {
+    "method": "GET",
+    "url": "/api/organizations",
+    "source": "backend/src/routes/organizations.routes.js",
+    "line": 16
+  },
+  {
+    "method": "POST",
+    "url": "/api/organizations",
+    "source": "backend/src/routes/organizations.routes.js",
+    "line": 34
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/organizations/:id",
+    "source": "backend/src/routes/organizations.routes.js",
+    "line": 68
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/organizations/:id",
+    "source": "backend/src/routes/organizations.routes.js",
+    "line": 50
+  },
+  {
+    "method": "GET",
+    "url": "/api/progress",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 79
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/attempts",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 308
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/composite",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 249
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/content",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 177
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/module-start",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 198
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/playback",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 208
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/reading",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 154
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/start",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 146
+  },
+  {
+    "method": "POST",
+    "url": "/api/progress/activities/:id/video",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 222
+  },
+  {
+    "method": "GET",
+    "url": "/api/progress/courses/:id",
+    "source": "backend/src/routes/progress.routes.js",
+    "line": 94
+  },
+  {
+    "method": "GET",
+    "url": "/api/reports/overview",
+    "source": "backend/src/routes/reports.routes.js",
+    "line": 10
+  },
+  {
+    "method": "GET",
+    "url": "/api/roles",
+    "source": "backend/src/routes/roles.routes.js",
+    "line": 20
+  },
+  {
+    "method": "POST",
+    "url": "/api/roles",
+    "source": "backend/src/routes/roles.routes.js",
+    "line": 31
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/roles/:id",
+    "source": "backend/src/routes/roles.routes.js",
+    "line": 53
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/roles/:id",
+    "source": "backend/src/routes/roles.routes.js",
+    "line": 39
+  },
+  {
+    "method": "GET",
+    "url": "/api/roles/permissions",
+    "source": "backend/src/routes/roles.routes.js",
+    "line": 19
+  },
+  {
+    "method": "GET",
+    "url": "/api/settings",
+    "source": "backend/src/routes/settings.routes.js",
+    "line": 58
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/settings",
+    "source": "backend/src/routes/settings.routes.js",
+    "line": 69
+  },
+  {
+    "method": "POST",
+    "url": "/api/settings/assets",
+    "source": "backend/src/routes/settings.routes.js",
+    "line": 46
+  },
+  {
+    "method": "GET",
+    "url": "/api/settings/assets/:id",
+    "source": "backend/src/routes/settings.routes.js",
+    "line": 29
+  },
+  {
+    "method": "GET",
+    "url": "/api/settings/public",
+    "source": "backend/src/routes/settings.routes.js",
+    "line": 22
+  },
+  {
+    "method": "GET",
+    "url": "/api/topics",
+    "source": "backend/src/routes/topics.routes.js",
+    "line": 22
+  },
+  {
+    "method": "POST",
+    "url": "/api/topics",
+    "source": "backend/src/routes/topics.routes.js",
+    "line": 55
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/topics/:id",
+    "source": "backend/src/routes/topics.routes.js",
+    "line": 86
+  },
+  {
+    "method": "GET",
+    "url": "/api/topics/:id",
+    "source": "backend/src/routes/topics.routes.js",
+    "line": 41
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/topics/:id",
+    "source": "backend/src/routes/topics.routes.js",
+    "line": 71
+  },
+  {
+    "method": "GET",
+    "url": "/api/users",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 136
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/users/:id",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 296
+  },
+  {
+    "method": "GET",
+    "url": "/api/users/:id",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 183
+  },
+  {
+    "method": "PATCH",
+    "url": "/api/users/:id",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 198
+  },
+  {
+    "method": "GET",
+    "url": "/api/users/authorized-emails",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 47
+  },
+  {
+    "method": "POST",
+    "url": "/api/users/authorized-emails",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 71
+  },
+  {
+    "method": "DELETE",
+    "url": "/api/users/authorized-emails/:id",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 121
+  },
+  {
+    "method": "GET",
+    "url": "/api/users/roles",
+    "source": "backend/src/routes/users.routes.js",
+    "line": 34
+  },
+  {
+    "method": "GET",
+    "url": "/health",
+    "source": "backend/src/app.js",
+    "line": 27
+  }
+]

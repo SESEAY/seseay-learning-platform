@@ -1,0 +1,20 @@
+{
+  "name": "seseay-platform-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "node scripts/run-test-suite.mjs unit",
+    "test:api": "node scripts/run-test-suite.mjs api",
+    "test:e2e": "node scripts/run-test-suite.mjs e2e",
+    "test:all": "npm run test:unit && npm run test:api && npm run test:e2e",
+    "test:report": "node scripts/test-report.mjs",
+    "coverage:sonar": "node scripts/sonar-coverage.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "supertest": "^7.1.4",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="633" viewBox="0 0 1200 633"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Entorno de desarrollo · Docker Compose</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Configuración del repositorio; no implica que los servicios estén ejecutándose</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="55.5" y="145" width="1089" height="423" viewBox="0 0 1089 423">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 397.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_docker</title>
+<path fill="#fbfcfe" stroke="#bccadb" d="M20,-8C20,-8 906,-8 906,-8 912,-8 918,-14 918,-20 918,-20 918,-250.4 918,-250.4 918,-256.4 912,-262.4 906,-262.4 906,-262.4 20,-262.4 20,-262.4 14,-262.4 8,-256.4 8,-250.4 8,-250.4 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="463" y="-242.2" font-family="Arial" font-size="18.00">Red Docker Compose</text>
+</g>
+<!-- browser -->
+<g id="node1" class="node">
+<title>browser</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M668.42,-372.4C668.42,-372.4 577.58,-372.4 577.58,-372.4 571.58,-372.4 565.58,-366.4 565.58,-360.4 565.58,-360.4 565.58,-322 565.58,-322 565.58,-316 571.58,-310 577.58,-310 577.58,-310 668.42,-310 668.42,-310 674.42,-310 680.42,-316 680.42,-322 680.42,-322 680.42,-360.4 680.42,-360.4 680.42,-366.4 674.42,-372.4 668.42,-372.4"/>
+<text xml:space="preserve" text-anchor="middle" x="623" y="-346.3" font-family="Arial" font-size="17.00" fill="#18324f">Navegador</text>
+<text xml:space="preserve" text-anchor="middle" x="623" y="-325.9" font-family="Arial" font-size="17.00" fill="#18324f">localhost</text>
+</g>
+<!-- web -->
+<g id="node2" class="node">
+<title>web</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M218.05,-214.6C218.05,-214.6 27.95,-214.6 27.95,-214.6 21.95,-214.6 15.95,-208.6 15.95,-202.6 15.95,-202.6 15.95,-164.2 15.95,-164.2 15.95,-158.2 21.95,-152.2 27.95,-152.2 27.95,-152.2 218.05,-152.2 218.05,-152.2 224.05,-152.2 230.05,-158.2 230.05,-164.2 230.05,-164.2 230.05,-202.6 230.05,-202.6 230.05,-208.6 224.05,-214.6 218.05,-214.6"/>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-188.5" font-family="Arial" font-size="17.00" fill="#18324f">Frontend · Vite</text>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-168.1" font-family="Arial" font-size="17.00" fill="#18324f">Puerto contenedor 3000</text>
+</g>
+<!-- browser&#45;&gt;web -->
+<g id="edge4" class="edge">
+<title>browser&#45;&gt;web</title>
+<path fill="none" stroke="#667d99" d="M565.28,-334.62C490.04,-325.92 355.39,-305.44 248,-262.4 221.24,-251.67 193.81,-235.27 171.49,-220.27"/>
+<polygon fill="#667d99" stroke="#667d99" points="173.26,-218.09 165.07,-215.89 170.1,-222.71 173.26,-218.09"/>
+<text xml:space="preserve" text-anchor="middle" x="348.87" y="-274.3" font-family="Arial" font-size="13.00" fill="#435974">localhost:3000</text>
+</g>
+<!-- api -->
+<g id="node3" class="node">
+<title>api</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M897.51,-224.8C897.51,-224.8 604.49,-224.8 604.49,-224.8 598.49,-224.8 592.49,-218.8 592.49,-212.8 592.49,-212.8 592.49,-154 592.49,-154 592.49,-148 598.49,-142 604.49,-142 604.49,-142 897.51,-142 897.51,-142 903.51,-142 909.51,-148 909.51,-154 909.51,-154 909.51,-212.8 909.51,-212.8 909.51,-218.8 903.51,-224.8 897.51,-224.8"/>
+<text xml:space="preserve" text-anchor="middle" x="751" y="-198.7" font-family="Arial" font-size="17.00" fill="#18324f">Backend · Express</text>
+<text xml:space="preserve" text-anchor="middle" x="751" y="-178.3" font-family="Arial" font-size="17.00" fill="#18324f">Puerto contenedor 4000</text>
+<text xml:space="preserve" text-anchor="middle" x="751" y="-157.9" font-family="Arial" font-size="17.00" fill="#18324f">Inicio: migraciones → seed → servidor</text>
+</g>
+<!-- browser&#45;&gt;api -->
+<g id="edge5" class="edge">
+<title>browser&#45;&gt;api</title>
+<path fill="none" stroke="#667d99" d="M648.29,-309.42C666.33,-287.46 690.93,-257.51 711.54,-232.43"/>
+<polygon fill="#667d99" stroke="#667d99" points="713.64,-234.28 716.56,-226.33 709.31,-230.73 713.64,-234.28"/>
+<text xml:space="preserve" text-anchor="middle" x="731.74" y="-274.3" font-family="Arial" font-size="13.00" fill="#435974">localhost:4000/api</text>
+</g>
+<!-- mail -->
+<g id="node5" class="node">
+<title>mail</title>
+<path fill="#f1ecfb" stroke="#9db0c8" stroke-width="1.2" d="M892.27,-78.4C892.27,-78.4 641.73,-78.4 641.73,-78.4 635.73,-78.4 629.73,-72.4 629.73,-66.4 629.73,-66.4 629.73,-28 629.73,-28 629.73,-22 635.73,-16 641.73,-16 641.73,-16 892.27,-16 892.27,-16 898.27,-16 904.27,-22 904.27,-28 904.27,-28 904.27,-66.4 904.27,-66.4 904.27,-72.4 898.27,-78.4 892.27,-78.4"/>
+<text xml:space="preserve" text-anchor="middle" x="767" y="-52.3" font-family="Arial" font-size="17.00" fill="#18324f">Mailpit</text>
+<text xml:space="preserve" text-anchor="middle" x="767" y="-31.9" font-family="Arial" font-size="17.00" fill="#18324f">SMTP :1025 · buzón web :8025</text>
+</g>
+<!-- browser&#45;&gt;mail -->
+<g id="edge6" class="edge">
+<title>browser&#45;&gt;mail</title>
+<path fill="none" stroke="#667d99" d="M680.7,-333.84C760.45,-323.73 897.95,-301.08 928,-262.4 972.04,-205.72 960.07,-149.61 906,-102.4 897.69,-95.15 888.3,-88.81 878.42,-83.28"/>
+<polygon fill="#667d99" stroke="#667d99" points="879.74,-80.8 871.36,-79.53 877.11,-85.75 879.74,-80.8"/>
+<text xml:space="preserve" text-anchor="middle" x="996.8" y="-179.5" font-family="Arial" font-size="13.00" fill="#435974">localhost:8025</text>
+</g>
+<!-- pg -->
+<g id="node6" class="node">
+<title>pg</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M544.31,-214.6C544.31,-214.6 277.69,-214.6 277.69,-214.6 271.69,-214.6 265.69,-208.6 265.69,-202.6 265.69,-202.6 265.69,-164.2 265.69,-164.2 265.69,-158.2 271.69,-152.2 277.69,-152.2 277.69,-152.2 544.31,-152.2 544.31,-152.2 550.31,-152.2 556.31,-158.2 556.31,-164.2 556.31,-164.2 556.31,-202.6 556.31,-202.6 556.31,-208.6 550.31,-214.6 544.31,-214.6"/>
+<text xml:space="preserve" text-anchor="middle" x="411" y="-188.5" font-family="Arial" font-size="17.00" fill="#18324f">pgAdmin 4</text>
+<text xml:space="preserve" text-anchor="middle" x="411" y="-168.1" font-family="Arial" font-size="17.00" fill="#18324f">Web :80 · volumen pgadmin_data</text>
+</g>
+<!-- browser&#45;&gt;pg -->
+<g id="edge7" class="edge">
+<title>browser&#45;&gt;pg</title>
+<path fill="none" stroke="#667d99" d="M581.12,-309.42C546.42,-283.92 497.04,-247.63 460.41,-220.71"/>
+<polygon fill="#667d99" stroke="#667d99" points="462.12,-218.49 454.02,-216.01 458.81,-223.01 462.12,-218.49"/>
+<text xml:space="preserve" text-anchor="middle" x="590.3" y="-274.3" font-family="Arial" font-size="13.00" fill="#435974">localhost:5050</text>
+</g>
+<!-- db -->
+<g id="node4" class="node">
+<title>db</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M559.56,-78.4C559.56,-78.4 318.44,-78.4 318.44,-78.4 312.44,-78.4 306.44,-72.4 306.44,-66.4 306.44,-66.4 306.44,-28 306.44,-28 306.44,-22 312.44,-16 318.44,-16 318.44,-16 559.56,-16 559.56,-16 565.56,-16 571.56,-22 571.56,-28 571.56,-28 571.56,-66.4 571.56,-66.4 571.56,-72.4 565.56,-78.4 559.56,-78.4"/>
+<text xml:space="preserve" text-anchor="middle" x="439" y="-52.3" font-family="Arial" font-size="17.00" fill="#18324f">PostgreSQL 17 Alpine</text>
+<text xml:space="preserve" text-anchor="middle" x="439" y="-31.9" font-family="Arial" font-size="17.00" fill="#18324f">5432 · volumen postgres_data</text>
+</g>
+<!-- api&#45;&gt;db -->
+<g id="edge1" class="edge">
+<title>api&#45;&gt;db</title>
+<path fill="none" stroke="#667d99" d="M655.69,-141.41C612.03,-122.62 560.84,-100.61 519.19,-82.69"/>
+<polygon fill="#667d99" stroke="#667d99" points="520.3,-80.12 511.84,-79.53 518.08,-85.26 520.3,-80.12"/>
+<text xml:space="preserve" text-anchor="middle" x="633.65" y="-106.3" font-family="Arial" font-size="13.00" fill="#435974">Prisma / SQL</text>
+</g>
+<!-- api&#45;&gt;mail -->
+<g id="edge2" class="edge">
+<title>api&#45;&gt;mail</title>
+<path fill="none" stroke="#667d99" d="M755.89,-141.41C757.92,-124.37 760.27,-104.67 762.28,-87.78"/>
+<polygon fill="#667d99" stroke="#667d99" points="765.02,-88.5 763.18,-80.22 759.45,-87.84 765.02,-88.5"/>
+<text xml:space="preserve" text-anchor="middle" x="828.72" y="-106.3" font-family="Arial" font-size="13.00" fill="#435974">Correo de recuperación</text>
+</g>
+<!-- pg&#45;&gt;db -->
+<g id="edge3" class="edge">
+<title>pg&#45;&gt;db</title>
+<path fill="none" stroke="#667d99" d="M417.42,-151.61C421.35,-132.77 426.43,-108.47 430.66,-88.16"/>
+<polygon fill="#667d99" stroke="#667d99" points="433.4,-88.73 432.3,-80.33 427.92,-87.59 433.4,-88.73"/>
+<text xml:space="preserve" text-anchor="middle" x="470.13" y="-106.3" font-family="Arial" font-size="13.00" fill="#435974">Administración</text>
+</g>
+</g>
+</svg>
+<text x="35" y="609" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuente: docker-compose.yml · Puertos mostrados por defecto; pueden cambiar mediante variables</text></svg>

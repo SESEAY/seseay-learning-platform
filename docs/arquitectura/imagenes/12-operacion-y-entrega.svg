@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="794" viewBox="0 0 1200 794"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Validación y entrega del proyecto</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Regresión automática y despliegue de referencia con Docker Compose</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="65" y="145" width="1070" height="584" viewBox="0 0 1070 584">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 558.8)">
+<title>G</title>
+<!-- git -->
+<g id="node1" class="node">
+<title>git</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M620.28,-533.6C620.28,-533.6 354.62,-533.6 354.62,-533.6 348.62,-533.6 342.62,-527.6 342.62,-521.6 342.62,-521.6 342.62,-462.8 342.62,-462.8 342.62,-456.8 348.62,-450.8 354.62,-450.8 354.62,-450.8 620.28,-450.8 620.28,-450.8 626.28,-450.8 632.28,-456.8 632.28,-462.8 632.28,-462.8 632.28,-521.6 632.28,-521.6 632.28,-527.6 626.28,-533.6 620.28,-533.6"/>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-507.5" font-family="Arial" font-size="17.00" fill="#18324f">Cambios de código</text>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-487.1" font-family="Arial" font-size="17.00" fill="#18324f">Push / Pull request / merge_group</text>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-466.7" font-family="Arial" font-size="17.00" fill="#18324f">O ejecución manual</text>
+</g>
+<!-- audit -->
+<g id="node2" class="node">
+<title>audit</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M290.89,-381.4C290.89,-381.4 12,-381.4 12,-381.4 6,-381.4 0,-375.4 0,-369.4 0,-369.4 0,-331 0,-331 0,-325 6,-319 12,-319 12,-319 290.89,-319 290.89,-319 296.89,-319 302.89,-325 302.89,-331 302.89,-331 302.89,-369.4 302.89,-369.4 302.89,-375.4 296.89,-381.4 290.89,-381.4"/>
+<text xml:space="preserve" text-anchor="middle" x="151.45" y="-355.3" font-family="Arial" font-size="17.00" fill="#18324f">Auditoría de dependencias</text>
+<text xml:space="preserve" text-anchor="middle" x="151.45" y="-334.9" font-family="Arial" font-size="17.00" fill="#18324f">npm audit: raíz, backend y frontend</text>
+</g>
+<!-- git&#45;&gt;audit -->
+<g id="edge1" class="edge">
+<title>git&#45;&gt;audit</title>
+<path fill="none" stroke="#667d99" d="M389.36,-450.33C340.03,-429.78 280.92,-405.15 233.96,-385.58"/>
+<polygon fill="#667d99" stroke="#667d99" points="235.19,-383.06 226.73,-382.57 233.04,-388.23 235.19,-383.06"/>
+</g>
+<!-- checks -->
+<g id="node3" class="node">
+<title>checks</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M623.54,-401.8C623.54,-401.8 351.35,-401.8 351.35,-401.8 345.35,-401.8 339.35,-395.8 339.35,-389.8 339.35,-389.8 339.35,-310.6 339.35,-310.6 339.35,-304.6 345.35,-298.6 351.35,-298.6 351.35,-298.6 623.54,-298.6 623.54,-298.6 629.54,-298.6 635.54,-304.6 635.54,-310.6 635.54,-310.6 635.54,-389.8 635.54,-389.8 635.54,-395.8 629.54,-401.8 623.54,-401.8"/>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-375.7" font-family="Arial" font-size="17.00" fill="#18324f">Validaciones y regresión</text>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-355.3" font-family="Arial" font-size="17.00" fill="#18324f">Backend · unitarias · API</text>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-334.9" font-family="Arial" font-size="17.00" fill="#18324f">Lint + build · migraciones Prisma</text>
+<text xml:space="preserve" text-anchor="middle" x="487.45" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">E2E: Chromium · Firefox · WebKit</text>
+</g>
+<!-- git&#45;&gt;checks -->
+<g id="edge2" class="edge">
+<title>git&#45;&gt;checks</title>
+<path fill="none" stroke="#667d99" d="M487.45,-450.33C487.45,-438.25 487.45,-424.76 487.45,-411.72"/>
+<polygon fill="#667d99" stroke="#667d99" points="490.25,-411.84 487.45,-403.84 484.65,-411.84 490.25,-411.84"/>
+</g>
+<!-- docker -->
+<g id="node4" class="node">
+<title>docker</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M1007.55,-401.8C1007.55,-401.8 683.34,-401.8 683.34,-401.8 677.34,-401.8 671.34,-395.8 671.34,-389.8 671.34,-389.8 671.34,-310.6 671.34,-310.6 671.34,-304.6 677.34,-298.6 683.34,-298.6 683.34,-298.6 1007.55,-298.6 1007.55,-298.6 1013.55,-298.6 1019.55,-304.6 1019.55,-310.6 1019.55,-310.6 1019.55,-389.8 1019.55,-389.8 1019.55,-395.8 1013.55,-401.8 1007.55,-401.8"/>
+<text xml:space="preserve" text-anchor="middle" x="845.45" y="-375.7" font-family="Arial" font-size="17.00" fill="#18324f">Despliegue de referencia</text>
+<text xml:space="preserve" text-anchor="middle" x="845.45" y="-355.3" font-family="Arial" font-size="17.00" fill="#18324f">Construir Docker Compose de producción</text>
+<text xml:space="preserve" text-anchor="middle" x="845.45" y="-334.9" font-family="Arial" font-size="17.00" fill="#18324f">Caddy HTTPS · aislamiento de puertos</text>
+<text xml:space="preserve" text-anchor="middle" x="845.45" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">Pruebas Playwright de despliegue</text>
+</g>
+<!-- git&#45;&gt;docker -->
+<g id="edge3" class="edge">
+<title>git&#45;&gt;docker</title>
+<path fill="none" stroke="#667d99" d="M591.96,-450.33C627.64,-436.37 668.14,-420.54 706.13,-405.68"/>
+<polygon fill="#667d99" stroke="#667d99" points="706.86,-408.4 713.29,-402.88 704.82,-403.19 706.86,-408.4"/>
+</g>
+<!-- results -->
+<g id="node5" class="node">
+<title>results</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M778.42,-249.6C778.42,-249.6 552.47,-249.6 552.47,-249.6 546.47,-249.6 540.47,-243.6 540.47,-237.6 540.47,-237.6 540.47,-178.8 540.47,-178.8 540.47,-172.8 546.47,-166.8 552.47,-166.8 552.47,-166.8 778.42,-166.8 778.42,-166.8 784.42,-166.8 790.42,-172.8 790.42,-178.8 790.42,-178.8 790.42,-237.6 790.42,-237.6 790.42,-243.6 784.42,-249.6 778.42,-249.6"/>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-223.5" font-family="Arial" font-size="17.00" fill="#18324f">Evidencias de pruebas</text>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-203.1" font-family="Arial" font-size="17.00" fill="#18324f">Logs · cobertura · reportes</text>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-182.7" font-family="Arial" font-size="17.00" fill="#18324f">Artefactos de GitHub Actions</text>
+</g>
+<!-- checks&#45;&gt;results -->
+<g id="edge4" class="edge">
+<title>checks&#45;&gt;results</title>
+<path fill="none" stroke="#667d99" d="M552.46,-298.06C570.02,-284.26 588.92,-269.39 606.14,-255.85"/>
+<polygon fill="#667d99" stroke="#667d99" points="607.66,-258.21 612.22,-251.06 604.2,-253.81 607.66,-258.21"/>
+</g>
+<!-- docker&#45;&gt;results -->
+<g id="edge5" class="edge">
+<title>docker&#45;&gt;results</title>
+<path fill="none" stroke="#667d99" d="M779.7,-298.06C761.95,-284.26 742.84,-269.39 725.42,-255.85"/>
+<polygon fill="#667d99" stroke="#667d99" points="727.3,-253.76 719.26,-251.06 723.86,-258.18 727.3,-253.76"/>
+</g>
+<!-- publish -->
+<g id="node6" class="node">
+<title>publish</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M795.43,-103.2C795.43,-103.2 535.46,-103.2 535.46,-103.2 529.46,-103.2 523.46,-97.2 523.46,-91.2 523.46,-91.2 523.46,-12 523.46,-12 523.46,-6 529.46,0 535.46,0 535.46,0 795.43,0 795.43,0 801.43,0 807.43,-6 807.43,-12 807.43,-12 807.43,-91.2 807.43,-91.2 807.43,-97.2 801.43,-103.2 795.43,-103.2"/>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-77.1" font-family="Arial" font-size="17.00" fill="#18324f">Publicación en servidor</text>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-56.7" font-family="Arial" font-size="17.00" fill="#18324f">Configurar dominio y variables</text>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-36.3" font-family="Arial" font-size="17.00" fill="#18324f">Construir y arrancar Compose</text>
+<text xml:space="preserve" text-anchor="middle" x="665.45" y="-15.9" font-family="Arial" font-size="17.00" fill="#18324f">Verificar salud y acceso funcional</text>
+</g>
+<!-- results&#45;&gt;publish -->
+<g id="edge6" class="edge">
+<title>results&#45;&gt;publish</title>
+<path fill="none" stroke="#667d99" d="M665.45,-166.58C665.45,-150.2 665.45,-130.96 665.45,-113"/>
+<polygon fill="#667d99" stroke="#667d99" points="668.25,-113.26 665.45,-105.26 662.65,-113.26 668.25,-113.26"/>
+<text xml:space="preserve" text-anchor="middle" x="771.32" y="-131.1" font-family="Arial" font-size="13.00" fill="#435974">Procedimiento manual documentado</text>
+</g>
+</g>
+</svg>
+<text x="35" y="770" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuentes: .github/workflows/regression.yml, docker-compose.prod.yml y README.md</text></svg>

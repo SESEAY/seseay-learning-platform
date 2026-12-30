@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1020" viewBox="0 0 1200 1020"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">SESEAY · Arquitectura del sistema</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Vista lógica de componentes y responsabilidades</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="131.5" y="145" width="937" height="810" viewBox="0 0 937 810">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 784.6)">
+<title>G</title>
+<!-- people -->
+<g id="node1" class="node">
+<title>people</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M687.49,-759.4C687.49,-759.4 366.11,-759.4 366.11,-759.4 360.11,-759.4 354.11,-753.4 354.11,-747.4 354.11,-747.4 354.11,-709 354.11,-709 354.11,-703 360.11,-697 366.11,-697 366.11,-697 687.49,-697 687.49,-697 693.49,-697 699.49,-703 699.49,-709 699.49,-709 699.49,-747.4 699.49,-747.4 699.49,-753.4 693.49,-759.4 687.49,-759.4"/>
+<text xml:space="preserve" text-anchor="middle" x="526.8" y="-733.3" font-family="Arial" font-size="17.00" fill="#18324f">Personas usuarias</text>
+<text xml:space="preserve" text-anchor="middle" x="526.8" y="-712.9" font-family="Arial" font-size="17.00" fill="#18324f">Administración · docencia · participantes</text>
+</g>
+<!-- ui -->
+<g id="node2" class="node">
+<title>ui</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M671.9,-633.4C671.9,-633.4 381.7,-633.4 381.7,-633.4 375.7,-633.4 369.7,-627.4 369.7,-621.4 369.7,-621.4 369.7,-562.6 369.7,-562.6 369.7,-556.6 375.7,-550.6 381.7,-550.6 381.7,-550.6 671.9,-550.6 671.9,-550.6 677.9,-550.6 683.9,-556.6 683.9,-562.6 683.9,-562.6 683.9,-621.4 683.9,-621.4 683.9,-627.4 677.9,-633.4 671.9,-633.4"/>
+<text xml:space="preserve" text-anchor="middle" x="526.8" y="-607.3" font-family="Arial" font-size="17.00" fill="#18324f">Frontend React 19</text>
+<text xml:space="preserve" text-anchor="middle" x="526.8" y="-586.9" font-family="Arial" font-size="17.00" fill="#18324f">React Router · Tailwind CSS</text>
+<text xml:space="preserve" text-anchor="middle" x="526.8" y="-566.5" font-family="Arial" font-size="17.00" fill="#18324f">Vite · AuthContext · PlatformContext</text>
+</g>
+<!-- people&#45;&gt;ui -->
+<g id="edge1" class="edge">
+<title>people&#45;&gt;ui</title>
+<path fill="none" stroke="#667d99" d="M526.8,-696.41C526.8,-680.6 526.8,-660.93 526.8,-643.01"/>
+<polygon fill="#667d99" stroke="#667d99" points="529.6,-643.34 526.8,-635.34 524,-643.34 529.6,-643.34"/>
+<text xml:space="preserve" text-anchor="middle" x="558.6" y="-661.3" font-family="Arial" font-size="13.00" fill="#435974">Navegador</text>
+</g>
+<!-- api -->
+<g id="node3" class="node">
+<title>api</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M488.84,-487C488.84,-487 196.76,-487 196.76,-487 190.76,-487 184.76,-481 184.76,-475 184.76,-475 184.76,-416.2 184.76,-416.2 184.76,-410.2 190.76,-404.2 196.76,-404.2 196.76,-404.2 488.84,-404.2 488.84,-404.2 494.84,-404.2 500.84,-410.2 500.84,-416.2 500.84,-416.2 500.84,-475 500.84,-475 500.84,-481 494.84,-487 488.84,-487"/>
+<text xml:space="preserve" text-anchor="middle" x="342.8" y="-460.9" font-family="Arial" font-size="17.00" fill="#18324f">API REST · Node.js / Express 5</text>
+<text xml:space="preserve" text-anchor="middle" x="342.8" y="-440.5" font-family="Arial" font-size="17.00" fill="#18324f">/api · JSON · puerto 4000</text>
+<text xml:space="preserve" text-anchor="middle" x="342.8" y="-420.1" font-family="Arial" font-size="17.00" fill="#18324f">Autenticación · permisos · validación</text>
+</g>
+<!-- ui&#45;&gt;api -->
+<g id="edge2" class="edge">
+<title>ui&#45;&gt;api</title>
+<path fill="none" stroke="#667d99" d="M474.56,-550.01C452.03,-532.33 425.56,-511.55 402.28,-493.28"/>
+<polygon fill="#667d99" stroke="#667d99" points="404.06,-491.12 396.04,-488.38 400.6,-495.52 404.06,-491.12"/>
+<text xml:space="preserve" text-anchor="middle" x="517.28" y="-514.9" font-family="Arial" font-size="13.00" fill="#435974">fetch · credentials: include</text>
+</g>
+<!-- external -->
+<g id="node8" class="node">
+<title>external</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M874.89,-476.8C874.89,-476.8 548.71,-476.8 548.71,-476.8 542.71,-476.8 536.71,-470.8 536.71,-464.8 536.71,-464.8 536.71,-426.4 536.71,-426.4 536.71,-420.4 542.71,-414.4 548.71,-414.4 548.71,-414.4 874.89,-414.4 874.89,-414.4 880.89,-414.4 886.89,-420.4 886.89,-426.4 886.89,-426.4 886.89,-464.8 886.89,-464.8 886.89,-470.8 880.89,-476.8 874.89,-476.8"/>
+<text xml:space="preserve" text-anchor="middle" x="711.8" y="-450.7" font-family="Arial" font-size="17.00" fill="#18324f">Contenido externo</text>
+<text xml:space="preserve" text-anchor="middle" x="711.8" y="-430.3" font-family="Arial" font-size="17.00" fill="#18324f">YouTube · enlaces · contenido embebido</text>
+</g>
+<!-- ui&#45;&gt;external -->
+<g id="edge7" class="edge">
+<title>ui&#45;&gt;external</title>
+<path fill="none" stroke="#667d99" d="M579.32,-550.01C606.37,-528.9 639.06,-503.38 665.2,-482.97"/>
+<polygon fill="#667d99" stroke="#667d99" points="666.62,-485.42 671.2,-478.29 663.17,-481.01 666.62,-485.42"/>
+<text xml:space="preserve" text-anchor="middle" x="677.96" y="-514.9" font-family="Arial" font-size="13.00" fill="#435974">Según la actividad</text>
+</g>
+<!-- services -->
+<g id="node4" class="node">
+<title>services</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M301.72,-340.6C301.72,-340.6 39.88,-340.6 39.88,-340.6 33.88,-340.6 27.88,-334.6 27.88,-328.6 27.88,-328.6 27.88,-269.8 27.88,-269.8 27.88,-263.8 33.88,-257.8 39.88,-257.8 39.88,-257.8 301.72,-257.8 301.72,-257.8 307.72,-257.8 313.72,-263.8 313.72,-269.8 313.72,-269.8 313.72,-328.6 313.72,-328.6 313.72,-334.6 307.72,-340.6 301.72,-340.6"/>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">Servicios de aplicación</text>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-294.1" font-family="Arial" font-size="17.00" fill="#18324f">Cursos y audiencias · progreso</text>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-273.7" font-family="Arial" font-size="17.00" fill="#18324f">Evaluación · certificados · marca</text>
+</g>
+<!-- api&#45;&gt;services -->
+<g id="edge3" class="edge">
+<title>api&#45;&gt;services</title>
+<path fill="none" stroke="#667d99" d="M293.97,-403.61C273,-386 248.38,-365.33 226.69,-347.12"/>
+<polygon fill="#667d99" stroke="#667d99" points="228.54,-345.02 220.61,-342.02 224.94,-349.31 228.54,-345.02"/>
+</g>
+<!-- auth -->
+<g id="node7" class="node">
+<title>auth</title>
+<path fill="#f1ecfb" stroke="#9db0c8" stroke-width="1.2" d="M667.93,-340.6C667.93,-340.6 361.67,-340.6 361.67,-340.6 355.67,-340.6 349.67,-334.6 349.67,-328.6 349.67,-328.6 349.67,-269.8 349.67,-269.8 349.67,-263.8 355.67,-257.8 361.67,-257.8 361.67,-257.8 667.93,-257.8 667.93,-257.8 673.93,-257.8 679.93,-263.8 679.93,-269.8 679.93,-269.8 679.93,-328.6 679.93,-328.6 679.93,-334.6 673.93,-340.6 667.93,-340.6"/>
+<text xml:space="preserve" text-anchor="middle" x="514.8" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">Proveedor de identidad</text>
+<text xml:space="preserve" text-anchor="middle" x="514.8" y="-294.1" font-family="Arial" font-size="17.00" fill="#18324f">bcrypt · JWT firmado</text>
+<text xml:space="preserve" text-anchor="middle" x="514.8" y="-273.7" font-family="Arial" font-size="17.00" fill="#18324f">Recuperación de contraseña por SMTP</text>
+</g>
+<!-- api&#45;&gt;auth -->
+<g id="edge6" class="edge">
+<title>api&#45;&gt;auth</title>
+<path fill="none" stroke="#667d99" d="M391.63,-403.61C412.6,-386 437.22,-365.33 458.91,-347.12"/>
+<polygon fill="#667d99" stroke="#667d99" points="460.66,-349.31 464.99,-342.02 457.06,-345.02 460.66,-349.31"/>
+<text xml:space="preserve" text-anchor="middle" x="488.15" y="-368.5" font-family="Arial" font-size="13.00" fill="#435974">Autenticación local</text>
+</g>
+<!-- orm -->
+<g id="node5" class="node">
+<title>orm</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M329.6,-208.8C329.6,-208.8 12,-208.8 12,-208.8 6,-208.8 0,-202.8 0,-196.8 0,-196.8 0,-158.4 0,-158.4 0,-152.4 6,-146.4 12,-146.4 12,-146.4 329.6,-146.4 329.6,-146.4 335.6,-146.4 341.6,-152.4 341.6,-158.4 341.6,-158.4 341.6,-196.8 341.6,-196.8 341.6,-202.8 335.6,-208.8 329.6,-208.8"/>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-182.7" font-family="Arial" font-size="17.00" fill="#18324f">Prisma ORM 6</text>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-162.3" font-family="Arial" font-size="17.00" fill="#18324f">Consultas · transacciones · migraciones</text>
+</g>
+<!-- services&#45;&gt;orm -->
+<g id="edge4" class="edge">
+<title>services&#45;&gt;orm</title>
+<path fill="none" stroke="#667d99" d="M170.8,-257.37C170.8,-244.76 170.8,-230.88 170.8,-218.34"/>
+<polygon fill="#667d99" stroke="#667d99" points="173.6,-218.56 170.8,-210.56 168,-218.56 173.6,-218.56"/>
+</g>
+<!-- db -->
+<g id="node6" class="node">
+<title>db</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M325.85,-82.8C325.85,-82.8 15.75,-82.8 15.75,-82.8 9.75,-82.8 3.75,-76.8 3.75,-70.8 3.75,-70.8 3.75,-12 3.75,-12 3.75,-6 9.75,0 15.75,0 15.75,0 325.85,0 325.85,0 331.85,0 337.85,-6 337.85,-12 337.85,-12 337.85,-70.8 337.85,-70.8 337.85,-76.8 331.85,-82.8 325.85,-82.8"/>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-56.7" font-family="Arial" font-size="17.00" fill="#18324f">PostgreSQL 17</text>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-36.3" font-family="Arial" font-size="17.00" fill="#18324f">Identidad local · sesiones · aprendizaje</text>
+<text xml:space="preserve" text-anchor="middle" x="170.8" y="-15.9" font-family="Arial" font-size="17.00" fill="#18324f">Configuración y archivos institucionales</text>
+</g>
+<!-- orm&#45;&gt;db -->
+<g id="edge5" class="edge">
+<title>orm&#45;&gt;db</title>
+<path fill="none" stroke="#667d99" d="M170.8,-145.81C170.8,-130 170.8,-110.33 170.8,-92.41"/>
+<polygon fill="#667d99" stroke="#667d99" points="173.6,-92.74 170.8,-84.74 168,-92.74 173.6,-92.74"/>
+<text xml:space="preserve" text-anchor="middle" x="183.81" y="-110.7" font-family="Arial" font-size="13.00" fill="#435974">SQL</text>
+</g>
+</g>
+</svg>
+<text x="35" y="996" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuente: código y documentación del repositorio · 26 nov 2026</text></svg>

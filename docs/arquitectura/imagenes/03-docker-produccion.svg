@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="779" viewBox="0 0 1200 779"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Alternativa de producción · VM con Docker</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Topología disponible en docker-compose.prod.yml; despliegue no comprobado</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="50.5" y="145" width="1099" height="569" viewBox="0 0 1099 569">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 544)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_vm</title>
+<path fill="#fbfcfe" stroke="#bccadb" d="M20,-8C20,-8 781,-8 781,-8 787,-8 793,-14 793,-20 793,-20 793,-396.8 793,-396.8 793,-402.8 787,-408.8 781,-408.8 781,-408.8 20,-408.8 20,-408.8 14,-408.8 8,-402.8 8,-396.8 8,-396.8 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="400.5" y="-388.6" font-family="Arial" font-size="18.00">Máquina virtual · Docker Compose</text>
+</g>
+<!-- browser -->
+<g id="node1" class="node">
+<title>browser</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M396.31,-518.8C396.31,-518.8 267.69,-518.8 267.69,-518.8 261.69,-518.8 255.69,-512.8 255.69,-506.8 255.69,-506.8 255.69,-468.4 255.69,-468.4 255.69,-462.4 261.69,-456.4 267.69,-456.4 267.69,-456.4 396.31,-456.4 396.31,-456.4 402.31,-456.4 408.31,-462.4 408.31,-468.4 408.31,-468.4 408.31,-506.8 408.31,-506.8 408.31,-512.8 402.31,-518.8 396.31,-518.8"/>
+<text xml:space="preserve" text-anchor="middle" x="332" y="-492.7" font-family="Arial" font-size="17.00" fill="#18324f">Navegador</text>
+<text xml:space="preserve" text-anchor="middle" x="332" y="-472.3" font-family="Arial" font-size="17.00" fill="#18324f">Dominio público</text>
+</g>
+<!-- caddy -->
+<g id="node2" class="node">
+<title>caddy</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M443.06,-371.2C443.06,-371.2 220.94,-371.2 220.94,-371.2 214.94,-371.2 208.94,-365.2 208.94,-359.2 208.94,-359.2 208.94,-300.4 208.94,-300.4 208.94,-294.4 214.94,-288.4 220.94,-288.4 220.94,-288.4 443.06,-288.4 443.06,-288.4 449.06,-288.4 455.06,-294.4 455.06,-300.4 455.06,-300.4 455.06,-359.2 455.06,-359.2 455.06,-365.2 449.06,-371.2 443.06,-371.2"/>
+<text xml:space="preserve" text-anchor="middle" x="332" y="-345.1" font-family="Arial" font-size="17.00" fill="#18324f">Caddy 2.8</text>
+<text xml:space="preserve" text-anchor="middle" x="332" y="-324.7" font-family="Arial" font-size="17.00" fill="#18324f">Entrada pública :80 / :443</text>
+<text xml:space="preserve" text-anchor="middle" x="332" y="-304.3" font-family="Arial" font-size="17.00" fill="#18324f">HTTPS · certificados ACME</text>
+</g>
+<!-- browser&#45;&gt;caddy -->
+<g id="edge5" class="edge">
+<title>browser&#45;&gt;caddy</title>
+<path fill="none" stroke="#667d99" d="M332,-455.82C332,-434.43 332,-405.45 332,-380.78"/>
+<polygon fill="#667d99" stroke="#667d99" points="334.8,-381.07 332,-373.07 329.2,-381.07 334.8,-381.07"/>
+<text xml:space="preserve" text-anchor="middle" x="367.76" y="-420.7" font-family="Arial" font-size="13.00" fill="#435974">HTTPS :443</text>
+</g>
+<!-- web -->
+<g id="node3" class="node">
+<title>web</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M309.87,-224.8C309.87,-224.8 28.13,-224.8 28.13,-224.8 22.13,-224.8 16.13,-218.8 16.13,-212.8 16.13,-212.8 16.13,-174.4 16.13,-174.4 16.13,-168.4 22.13,-162.4 28.13,-162.4 28.13,-162.4 309.87,-162.4 309.87,-162.4 315.87,-162.4 321.87,-168.4 321.87,-174.4 321.87,-174.4 321.87,-212.8 321.87,-212.8 321.87,-218.8 315.87,-224.8 309.87,-224.8"/>
+<text xml:space="preserve" text-anchor="middle" x="169" y="-198.7" font-family="Arial" font-size="17.00" fill="#18324f">Nginx · frontend</text>
+<text xml:space="preserve" text-anchor="middle" x="169" y="-178.3" font-family="Arial" font-size="17.00" fill="#18324f">React compilado · puerto interno 80</text>
+</g>
+<!-- caddy&#45;&gt;web -->
+<g id="edge1" class="edge">
+<title>caddy&#45;&gt;web</title>
+<path fill="none" stroke="#667d99" d="M282.21,-287.81C260.35,-269.81 234.89,-248.85 213.65,-231.36"/>
+<polygon fill="#667d99" stroke="#667d99" points="215.45,-229.22 207.5,-226.29 211.89,-233.54 215.45,-229.22"/>
+<text xml:space="preserve" text-anchor="middle" x="292.77" y="-252.7" font-family="Arial" font-size="13.00" fill="#435974">Resto de rutas</text>
+</g>
+<!-- api -->
+<g id="node4" class="node">
+<title>api</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M772.51,-224.8C772.51,-224.8 615.49,-224.8 615.49,-224.8 609.49,-224.8 603.49,-218.8 603.49,-212.8 603.49,-212.8 603.49,-174.4 603.49,-174.4 603.49,-168.4 609.49,-162.4 615.49,-162.4 615.49,-162.4 772.51,-162.4 772.51,-162.4 778.51,-162.4 784.51,-168.4 784.51,-174.4 784.51,-174.4 784.51,-212.8 784.51,-212.8 784.51,-218.8 778.51,-224.8 772.51,-224.8"/>
+<text xml:space="preserve" text-anchor="middle" x="694" y="-198.7" font-family="Arial" font-size="17.00" fill="#18324f">Express · backend</text>
+<text xml:space="preserve" text-anchor="middle" x="694" y="-178.3" font-family="Arial" font-size="17.00" fill="#18324f">Puerto interno 4000</text>
+</g>
+<!-- caddy&#45;&gt;api -->
+<g id="edge2" class="edge">
+<title>caddy&#45;&gt;api</title>
+<path fill="none" stroke="#667d99" d="M442.58,-287.81C493.77,-268.83 553.87,-246.55 602.47,-228.53"/>
+<polygon fill="#667d99" stroke="#667d99" points="603.15,-231.27 609.68,-225.86 601.21,-226.01 603.15,-231.27"/>
+<text xml:space="preserve" text-anchor="middle" x="586.62" y="-252.7" font-family="Arial" font-size="13.00" fill="#435974">/api/* y /health</text>
+</g>
+<!-- db -->
+<g id="node5" class="node">
+<title>db</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M702.56,-98.8C702.56,-98.8 427.44,-98.8 427.44,-98.8 421.44,-98.8 415.44,-92.8 415.44,-86.8 415.44,-86.8 415.44,-28 415.44,-28 415.44,-22 421.44,-16 427.44,-16 427.44,-16 702.56,-16 702.56,-16 708.56,-16 714.56,-22 714.56,-28 714.56,-28 714.56,-86.8 714.56,-86.8 714.56,-92.8 708.56,-98.8 702.56,-98.8"/>
+<text xml:space="preserve" text-anchor="middle" x="565" y="-72.7" font-family="Arial" font-size="17.00" fill="#18324f">PostgreSQL 17</text>
+<text xml:space="preserve" text-anchor="middle" x="565" y="-52.3" font-family="Arial" font-size="17.00" fill="#18324f">Puerto interno 5432</text>
+<text xml:space="preserve" text-anchor="middle" x="565" y="-31.9" font-family="Arial" font-size="17.00" fill="#18324f">Volumen persistente postgres_data</text>
+</g>
+<!-- api&#45;&gt;db -->
+<g id="edge3" class="edge">
+<title>api&#45;&gt;db</title>
+<path fill="none" stroke="#667d99" d="M664.4,-161.81C648.5,-145.27 628.56,-124.52 610.71,-105.95"/>
+<polygon fill="#667d99" stroke="#667d99" points="612.85,-104.14 605.29,-100.31 608.81,-108.02 612.85,-104.14"/>
+<text xml:space="preserve" text-anchor="middle" x="679.7" y="-126.7" font-family="Arial" font-size="13.00" fill="#435974">Prisma / SQL</text>
+</g>
+<!-- smtp -->
+<g id="node7" class="node">
+<title>smtp</title>
+<path fill="#f1ecfb" stroke="#9db0c8" stroke-width="1.2" d="M1036.57,-88.6C1036.57,-88.6 813.43,-88.6 813.43,-88.6 807.43,-88.6 801.43,-82.6 801.43,-76.6 801.43,-76.6 801.43,-38.2 801.43,-38.2 801.43,-32.2 807.43,-26.2 813.43,-26.2 813.43,-26.2 1036.57,-26.2 1036.57,-26.2 1042.57,-26.2 1048.57,-32.2 1048.57,-38.2 1048.57,-38.2 1048.57,-76.6 1048.57,-76.6 1048.57,-82.6 1042.57,-88.6 1036.57,-88.6"/>
+<text xml:space="preserve" text-anchor="middle" x="925" y="-62.5" font-family="Arial" font-size="17.00" fill="#18324f">Proveedor SMTP</text>
+<text xml:space="preserve" text-anchor="middle" x="925" y="-42.1" font-family="Arial" font-size="17.00" fill="#18324f">Recuperación en modo local</text>
+</g>
+<!-- api&#45;&gt;smtp -->
+<g id="edge6" class="edge">
+<title>api&#45;&gt;smtp</title>
+<path fill="none" stroke="#667d99" d="M747,-161.81C781.92,-141.52 827.75,-114.9 864.16,-93.75"/>
+<polygon fill="#667d99" stroke="#667d99" points="865.43,-96.25 870.94,-89.81 862.62,-91.4 865.43,-96.25"/>
+<text xml:space="preserve" text-anchor="middle" x="863.33" y="-126.7" font-family="Arial" font-size="13.00" fill="#435974">SMTP configurado</text>
+</g>
+<!-- pg -->
+<g id="node6" class="node">
+<title>pg</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M555.67,-224.8C555.67,-224.8 370.33,-224.8 370.33,-224.8 364.33,-224.8 358.33,-218.8 358.33,-212.8 358.33,-212.8 358.33,-174.4 358.33,-174.4 358.33,-168.4 364.33,-162.4 370.33,-162.4 370.33,-162.4 555.67,-162.4 555.67,-162.4 561.67,-162.4 567.67,-168.4 567.67,-174.4 567.67,-174.4 567.67,-212.8 567.67,-212.8 567.67,-218.8 561.67,-224.8 555.67,-224.8"/>
+<text xml:space="preserve" text-anchor="middle" x="463" y="-198.7" font-family="Arial" font-size="17.00" fill="#18324f">pgAdmin opcional</text>
+<text xml:space="preserve" text-anchor="middle" x="463" y="-178.3" font-family="Arial" font-size="17.00" fill="#18324f">Perfil tools · host :5050</text>
+</g>
+<!-- pg&#45;&gt;db -->
+<g id="edge4" class="edge">
+<title>pg&#45;&gt;db</title>
+<path fill="none" stroke="#667d99" d="M483.59,-161.98C492.09,-149.65 502.18,-135.39 511.75,-122.8 515.8,-117.48 520.11,-111.99 524.46,-106.56"/>
+<polygon fill="#667d99" stroke="#667d99" points="526.6,-108.38 529.45,-100.4 522.24,-104.86 526.6,-108.38"/>
+<text xml:space="preserve" text-anchor="middle" x="554.38" y="-126.7" font-family="Arial" font-size="13.00" fill="#435974">Administración</text>
+</g>
+</g>
+</svg>
+<text x="35" y="755" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuentes: docker-compose.prod.yml y deploy/Caddyfile · pgAdmin publica puerto solo al habilitar tools</text></svg>

@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2471" viewBox="0 0 1200 2471"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Base de datos · Cursos, contenido y audiencia</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Referencias a User, Role, Organization y CertificateTemplate visibles como FK; relaciones en la vista general</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="298" y="145" width="604" height="2261" viewBox="0 0 604 2261">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 2236)">
+<title>G</title>
+<!-- Course -->
+<g id="node1" class="node">
+<title>Course</title>
+<path fill="#9db0c8" stroke="none" stroke-width="1.2" d="M400.97,-2210.8C400.97,-2210.8 44.61,-2210.8 44.61,-2210.8 38.61,-2210.8 32.61,-2204.8 32.61,-2198.8 32.61,-2198.8 32.61,-1404 32.61,-1404 32.61,-1398 38.61,-1392 44.61,-1392 44.61,-1392 400.97,-1392 400.97,-1392 406.97,-1392 412.97,-1398 412.97,-1404 412.97,-1404 412.97,-2198.8 412.97,-2198.8 412.97,-2204.8 406.97,-2210.8 400.97,-2210.8"/>
+<polygon fill="white" stroke="none" points="32.61,-1392 32.61,-2210.8 412.97,-2210.8 412.97,-1392 32.61,-1392"/>
+<polygon fill="none" stroke="#9eb2c9" points="32.61,-1392 32.61,-2210.8 412.97,-2210.8 412.97,-1392 32.61,-1392"/>
+<polygon fill="#eaf2fc" stroke="none" points="33.61,-2175.4 33.61,-2209.8 411.97,-2209.8 411.97,-2175.4 33.61,-2175.4"/>
+<text xml:space="preserve" text-anchor="start" x="193.5" y="-2188.5" font-family="Arial" font-weight="bold" font-size="17.00" fill="#18324f">Course</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-2151.4" font-family="Arial" font-size="17.00" fill="#687d95">PK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-2151.4" font-family="Arial" font-size="17.00" fill="#18324f">id</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-2151.4" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-2117" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-2117" font-family="Arial" font-size="17.00" fill="#18324f">title</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-2117" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-2082.6" font-family="Arial" font-size="17.00" fill="#687d95">UQ</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-2082.6" font-family="Arial" font-size="17.00" fill="#18324f">slug</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-2082.6" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-2048.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-2048.2" font-family="Arial" font-size="17.00" fill="#18324f">description</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-2048.2" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-2013.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-2013.8" font-family="Arial" font-size="17.00" fill="#18324f">category</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-2013.8" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1979.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1979.4" font-family="Arial" font-size="17.00" fill="#18324f">difficulty</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1979.4" font-family="Arial" font-size="17.00" fill="#546b85">CourseDifficulty</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1945" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1945" font-family="Arial" font-size="17.00" fill="#18324f">durationMinutes</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1945" font-family="Arial" font-size="17.00" fill="#546b85">Int</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1910.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1910.6" font-family="Arial" font-size="17.00" fill="#18324f">passingGrade</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1910.6" font-family="Arial" font-size="17.00" fill="#546b85">Float</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1876.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1876.2" font-family="Arial" font-size="17.00" fill="#18324f">status</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1876.2" font-family="Arial" font-size="17.00" fill="#546b85">CourseStatus</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1841.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1841.8" font-family="Arial" font-size="17.00" fill="#18324f">certificateEnabled</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1841.8" font-family="Arial" font-size="17.00" fill="#546b85">Boolean</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1807.4" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1807.4" font-family="Arial" font-size="17.00" fill="#18324f">certificateTemplateId</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1807.4" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1773" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1773" font-family="Arial" font-size="17.00" fill="#18324f">accessType</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1773" font-family="Arial" font-size="17.00" fill="#546b85">CourseAccessType</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1738.6" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1738.6" font-family="Arial" font-size="17.00" fill="#18324f">accessRoleId</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1738.6" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1704.2" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1704.2" font-family="Arial" font-size="17.00" fill="#18324f">accessOrganizationId</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1704.2" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1669.8" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1669.8" font-family="Arial" font-size="17.00" fill="#18324f">instructorId</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1669.8" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1635.4" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1635.4" font-family="Arial" font-size="17.00" fill="#18324f">organizationId</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1635.4" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1601" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1601" font-family="Arial" font-size="17.00" fill="#18324f">createdAt</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1601" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1566.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="80.11" y="-1566.6" font-family="Arial" font-size="17.00" fill="#18324f">updatedAt</text>
+<text xml:space="preserve" text-anchor="start" x="257.58" y="-1566.6" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1538.2" font-family="Arial" font-size="11.00" fill="#546b85">@@index([instructorId])</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1511" font-family="Arial" font-size="11.00" fill="#546b85">@@index([organizationId])</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1483.8" font-family="Arial" font-size="11.00" fill="#546b85">@@index([accessRoleId])</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1456.6" font-family="Arial" font-size="11.00" fill="#546b85">@@index([accessOrganizationId])</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1429.4" font-family="Arial" font-size="11.00" fill="#546b85">@@index([certificateTemplateId])</text>
+<text xml:space="preserve" text-anchor="start" x="40.61" y="-1402.2" font-family="Arial" font-size="11.00" fill="#546b85">@@index([status])</text>
+</g>
+<!-- CourseAccessUser -->
+<g id="node2" class="node">
+<title>CourseAccessUser</title>
+<path fill="#9db0c8" stroke="none" stroke-width="1.2" d="M227.57,-1259.6C227.57,-1259.6 12,-1259.6 12,-1259.6 6,-1259.6 0,-1253.6 0,-1247.6 0,-1247.6 0,-1077.6 0,-1077.6 0,-1071.6 6,-1065.6 12,-1065.6 12,-1065.6 227.57,-1065.6 227.57,-1065.6 233.57,-1065.6 239.57,-1071.6 239.57,-1077.6 239.57,-1077.6 239.57,-1247.6 239.57,-1247.6 239.57,-1253.6 233.57,-1259.6 227.57,-1259.6"/>
+<polygon fill="white" stroke="none" points="0,-1065.6 0,-1259.6 239.57,-1259.6 239.57,-1065.6 0,-1065.6"/>
+<polygon fill="none" stroke="#9eb2c9" points="0,-1065.6 0,-1259.6 239.57,-1259.6 239.57,-1065.6 0,-1065.6"/>
+<polygon fill="#eaf2fc" stroke="none" points="1,-1224.2 1,-1258.6 238.57,-1258.6 238.57,-1224.2 1,-1224.2"/>
+<text xml:space="preserve" text-anchor="start" x="41.83" y="-1237.3" font-family="Arial" font-weight="bold" font-size="17.00" fill="#18324f">CourseAccessUser</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-1200.2" font-family="Arial" font-size="17.00" fill="#687d95">PK FK</text>
+<text xml:space="preserve" text-anchor="start" x="71.12" y="-1200.2" font-family="Arial" font-size="17.00" fill="#18324f">courseId</text>
+<text xml:space="preserve" text-anchor="start" x="157.89" y="-1200.2" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-1165.8" font-family="Arial" font-size="17.00" fill="#687d95">PK FK</text>
+<text xml:space="preserve" text-anchor="start" x="71.12" y="-1165.8" font-family="Arial" font-size="17.00" fill="#18324f">userId</text>
+<text xml:space="preserve" text-anchor="start" x="157.89" y="-1165.8" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-1131.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="71.12" y="-1131.4" font-family="Arial" font-size="17.00" fill="#18324f">createdAt</text>
+<text xml:space="preserve" text-anchor="start" x="157.89" y="-1131.4" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-1103" font-family="Arial" font-size="11.00" fill="#546b85">@@id([courseId, userId])</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-1075.8" font-family="Arial" font-size="11.00" fill="#546b85">@@index([userId])</text>
+</g>
+<!-- Course&#45;&gt;CourseAccessUser -->
+<g id="edge1" class="edge">
+<title>Course&#45;&gt;CourseAccessUser</title>
+<path fill="none" stroke="#667d99" d="M156.75,-1392.15C149.43,-1346.86 142.53,-1304.22 136.72,-1268.3"/>
+<polygon fill="#667d99" stroke="#667d99" points="139.55,-1268.27 135.51,-1260.82 134.03,-1269.16 139.55,-1268.27"/>
+<text xml:space="preserve" text-anchor="middle" x="204.76" y="-1356.3" font-family="Arial" font-size="13.00" fill="#435974">courseId &#160;[1 : 0..N]</text>
+</g>
+<!-- CourseBlock -->
+<g id="node3" class="node">
+<title>CourseBlock</title>
+<path fill="#9db0c8" stroke="none" stroke-width="1.2" d="M486.07,-1328.4C486.07,-1328.4 287.5,-1328.4 287.5,-1328.4 281.5,-1328.4 275.5,-1322.4 275.5,-1316.4 275.5,-1316.4 275.5,-1008.8 275.5,-1008.8 275.5,-1002.8 281.5,-996.8 287.5,-996.8 287.5,-996.8 486.07,-996.8 486.07,-996.8 492.07,-996.8 498.07,-1002.8 498.07,-1008.8 498.07,-1008.8 498.07,-1316.4 498.07,-1316.4 498.07,-1322.4 492.07,-1328.4 486.07,-1328.4"/>
+<polygon fill="white" stroke="none" points="275.5,-996.8 275.5,-1328.4 498.07,-1328.4 498.07,-996.8 275.5,-996.8"/>
+<polygon fill="none" stroke="#9eb2c9" points="275.5,-996.8 275.5,-1328.4 498.07,-1328.4 498.07,-996.8 275.5,-996.8"/>
+<polygon fill="#eaf2fc" stroke="none" points="276.5,-1293 276.5,-1327.4 497.07,-1327.4 497.07,-1293 276.5,-1293"/>
+<text xml:space="preserve" text-anchor="start" x="334.36" y="-1306.1" font-family="Arial" font-weight="bold" font-size="17.00" fill="#18324f">CourseBlock</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1269" font-family="Arial" font-size="17.00" fill="#687d95">PK</text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1269" font-family="Arial" font-size="17.00" fill="#18324f">id</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1269" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1234.6" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1234.6" font-family="Arial" font-size="17.00" fill="#18324f">courseId</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1234.6" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1200.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1200.2" font-family="Arial" font-size="17.00" fill="#18324f">title</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1200.2" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1165.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1165.8" font-family="Arial" font-size="17.00" fill="#18324f">description</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1165.8" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1131.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1131.4" font-family="Arial" font-size="17.00" fill="#18324f">order</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1131.4" font-family="Arial" font-size="17.00" fill="#546b85">Int</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1097" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1097" font-family="Arial" font-size="17.00" fill="#18324f">createdAt</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1097" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1062.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-1062.6" font-family="Arial" font-size="17.00" fill="#18324f">updatedAt</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-1062.6" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1034.2" font-family="Arial" font-size="11.00" fill="#546b85">@@unique([courseId, order])</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-1007" font-family="Arial" font-size="11.00" fill="#546b85">@@index([courseId])</text>
+</g>
+<!-- Course&#45;&gt;CourseBlock -->
+<g id="edge2" class="edge">
+<title>Course&#45;&gt;CourseBlock</title>
+<path fill="none" stroke="#667d99" d="M327.93,-1392.15C332.77,-1373.35 337.49,-1355.01 342.02,-1337.41"/>
+<polygon fill="#667d99" stroke="#667d99" points="344.72,-1338.19 344,-1329.74 339.29,-1336.79 344.72,-1338.19"/>
+<text xml:space="preserve" text-anchor="middle" x="389.15" y="-1356.3" font-family="Arial" font-size="13.00" fill="#435974">courseId &#160;[1 : 0..N]</text>
+</g>
+<!-- Topic -->
+<g id="node4" class="node">
+<title>Topic</title>
+<path fill="#9db0c8" stroke="none" stroke-width="1.2" d="M486.07,-933.2C486.07,-933.2 287.5,-933.2 287.5,-933.2 281.5,-933.2 275.5,-927.2 275.5,-921.2 275.5,-921.2 275.5,-613.6 275.5,-613.6 275.5,-607.6 281.5,-601.6 287.5,-601.6 287.5,-601.6 486.07,-601.6 486.07,-601.6 492.07,-601.6 498.07,-607.6 498.07,-613.6 498.07,-613.6 498.07,-921.2 498.07,-921.2 498.07,-927.2 492.07,-933.2 486.07,-933.2"/>
+<polygon fill="white" stroke="none" points="275.5,-601.6 275.5,-933.2 498.07,-933.2 498.07,-601.6 275.5,-601.6"/>
+<polygon fill="none" stroke="#9eb2c9" points="275.5,-601.6 275.5,-933.2 498.07,-933.2 498.07,-601.6 275.5,-601.6"/>
+<polygon fill="#eaf2fc" stroke="none" points="276.5,-897.8 276.5,-932.2 497.07,-932.2 497.07,-897.8 276.5,-897.8"/>
+<text xml:space="preserve" text-anchor="start" x="364.12" y="-910.9" font-family="Arial" font-weight="bold" font-size="17.00" fill="#18324f">Topic</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-873.8" font-family="Arial" font-size="17.00" fill="#687d95">PK</text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-873.8" font-family="Arial" font-size="17.00" fill="#18324f">id</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-873.8" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-839.4" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-839.4" font-family="Arial" font-size="17.00" fill="#18324f">blockId</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-839.4" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-805" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-805" font-family="Arial" font-size="17.00" fill="#18324f">title</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-805" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-770.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-770.6" font-family="Arial" font-size="17.00" fill="#18324f">description</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-770.6" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-736.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-736.2" font-family="Arial" font-size="17.00" fill="#18324f">order</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-736.2" font-family="Arial" font-size="17.00" fill="#546b85">Int</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-701.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-701.8" font-family="Arial" font-size="17.00" fill="#18324f">createdAt</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-701.8" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-667.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="320.18" y="-667.4" font-family="Arial" font-size="17.00" fill="#18324f">updatedAt</text>
+<text xml:space="preserve" text-anchor="start" x="416.39" y="-667.4" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-639" font-family="Arial" font-size="11.00" fill="#546b85">@@unique([blockId, order])</text>
+<text xml:space="preserve" text-anchor="start" x="283.5" y="-611.8" font-family="Arial" font-size="11.00" fill="#546b85">@@index([blockId])</text>
+</g>
+<!-- CourseBlock&#45;&gt;Topic -->
+<g id="edge3" class="edge">
+<title>CourseBlock&#45;&gt;Topic</title>
+<path fill="none" stroke="#667d99" d="M386.79,-996.84C386.79,-978.84 386.79,-960.48 386.79,-942.37"/>
+<polygon fill="#667d99" stroke="#667d99" points="389.59,-942.45 386.79,-934.45 383.99,-942.45 389.59,-942.45"/>
+<text xml:space="preserve" text-anchor="middle" x="435.56" y="-961.1" font-family="Arial" font-size="13.00" fill="#435974">blockId &#160;[1 : 0..N]</text>
+</g>
+<!-- Activity -->
+<g id="node5" class="node">
+<title>Activity</title>
+<path fill="#9db0c8" stroke="none" stroke-width="1.2" d="M541.81,-538C541.81,-538 231.76,-538 231.76,-538 225.76,-538 219.76,-532 219.76,-526 219.76,-526 219.76,-12 219.76,-12 219.76,-6 225.76,0 231.76,0 231.76,0 541.81,0 541.81,0 547.81,0 553.81,-6 553.81,-12 553.81,-12 553.81,-526 553.81,-526 553.81,-532 547.81,-538 541.81,-538"/>
+<polygon fill="white" stroke="none" points="219.76,0 219.76,-538 553.81,-538 553.81,0 219.76,0"/>
+<polygon fill="none" stroke="#9eb2c9" points="219.76,0 219.76,-538 553.81,-538 553.81,0 219.76,0"/>
+<polygon fill="#eaf2fc" stroke="none" points="220.76,-502.6 220.76,-537 552.81,-537 552.81,-502.6 220.76,-502.6"/>
+<text xml:space="preserve" text-anchor="start" x="356.08" y="-515.7" font-family="Arial" font-weight="bold" font-size="17.00" fill="#18324f">Activity</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-478.6" font-family="Arial" font-size="17.00" fill="#687d95">PK</text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-478.6" font-family="Arial" font-size="17.00" fill="#18324f">id</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-478.6" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-444.2" font-family="Arial" font-size="17.00" fill="#687d95">FK</text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-444.2" font-family="Arial" font-size="17.00" fill="#18324f">topicId</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-444.2" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-409.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-409.8" font-family="Arial" font-size="17.00" fill="#18324f">title</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-409.8" font-family="Arial" font-size="17.00" fill="#546b85">String</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-375.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-375.4" font-family="Arial" font-size="17.00" fill="#18324f">instructions</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-375.4" font-family="Arial" font-size="17.00" fill="#546b85">String?</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-341" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-341" font-family="Arial" font-size="17.00" fill="#18324f">type</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-341" font-family="Arial" font-size="17.00" fill="#546b85">ActivityType</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-306.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-306.6" font-family="Arial" font-size="17.00" fill="#18324f">order</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-306.6" font-family="Arial" font-size="17.00" fill="#546b85">Int</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-272.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-272.2" font-family="Arial" font-size="17.00" fill="#18324f">content</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-272.2" font-family="Arial" font-size="17.00" fill="#546b85">Json</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-237.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-237.8" font-family="Arial" font-size="17.00" fill="#18324f">points</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-237.8" font-family="Arial" font-size="17.00" fill="#546b85">Float</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-203.4" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-203.4" font-family="Arial" font-size="17.00" fill="#18324f">minimumReadSeconds</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-203.4" font-family="Arial" font-size="17.00" fill="#546b85">Int</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-169" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-169" font-family="Arial" font-size="17.00" fill="#18324f">minimumWatchPercent</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-169" font-family="Arial" font-size="17.00" fill="#546b85">Float</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-134.6" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-134.6" font-family="Arial" font-size="17.00" fill="#18324f">maxAttempts</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-134.6" font-family="Arial" font-size="17.00" fill="#546b85">Int?</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-100.2" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-100.2" font-family="Arial" font-size="17.00" fill="#18324f">createdAt</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-100.2" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-65.8" font-family="Arial" font-size="17.00" fill="#687d95"> </text>
+<text xml:space="preserve" text-anchor="start" x="264.44" y="-65.8" font-family="Arial" font-size="17.00" fill="#18324f">updatedAt</text>
+<text xml:space="preserve" text-anchor="start" x="454.18" y="-65.8" font-family="Arial" font-size="17.00" fill="#546b85">DateTime</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-37.4" font-family="Arial" font-size="11.00" fill="#546b85">@@unique([topicId, order])</text>
+<text xml:space="preserve" text-anchor="start" x="227.76" y="-10.2" font-family="Arial" font-size="11.00" fill="#546b85">@@index([topicId])</text>
+</g>
+<!-- Topic&#45;&gt;Activity -->
+<g id="edge4" class="edge">
+<title>Topic&#45;&gt;Activity</title>
+<path fill="none" stroke="#667d99" d="M386.79,-601.8C386.79,-584.05 386.79,-565.66 386.79,-547.05"/>
+<polygon fill="#667d99" stroke="#667d99" points="389.59,-547.11 386.79,-539.11 383.99,-547.11 389.59,-547.11"/>
+<text xml:space="preserve" text-anchor="middle" x="434.12" y="-565.9" font-family="Arial" font-size="13.00" fill="#435974">topicId &#160;[1 : 0..N]</text>
+</g>
+</g>
+</svg>
+<text x="35" y="2447" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuente: backend/prisma/schema.prisma · Flecha: padre → hijo · ? nullable · PK primaria · FK foránea · UQ única</text></svg>

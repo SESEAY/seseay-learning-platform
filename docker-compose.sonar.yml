@@ -1,0 +1,13 @@
+services:
+  sonar:
+    image: sonarqube:community
+    ports:
+      - "127.0.0.1:9000:9000"
+    volumes:
+      - data:/opt/sonarqube/data
+      - extensions:/opt/sonarqube/extensions
+      - logs:/opt/sonarqube/logs
+volumes:
+  data:
+  extensions:
+  logs:

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1286" viewBox="0 0 1200 1286"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Autenticación y sesiones</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Acceso local y autorización por recurso</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="268" y="145" width="664" height="1076" viewBox="0 0 664 1076">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1050.6)">
+<title>G</title>
+<!-- register -->
+<g id="node1" class="node">
+<title>register</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M467.54,-1025.4C467.54,-1025.4 139.52,-1025.4 139.52,-1025.4 133.52,-1025.4 127.52,-1019.4 127.52,-1013.4 127.52,-1013.4 127.52,-954.6 127.52,-954.6 127.52,-948.6 133.52,-942.6 139.52,-942.6 139.52,-942.6 467.54,-942.6 467.54,-942.6 473.54,-942.6 479.54,-948.6 479.54,-954.6 479.54,-954.6 479.54,-1013.4 479.54,-1013.4 479.54,-1019.4 473.54,-1025.4 467.54,-1025.4"/>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-999.3" font-family="Arial" font-size="17.00" fill="#18324f">Registro autorizado</text>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-978.9" font-family="Arial" font-size="17.00" fill="#18324f">AuthorizedEmail → User</text>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-958.5" font-family="Arial" font-size="17.00" fill="#18324f">Rol y organización asignados previamente</text>
+</g>
+<!-- login -->
+<g id="node2" class="node">
+<title>login</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M468.95,-893.6C468.95,-893.6 138.11,-893.6 138.11,-893.6 132.11,-893.6 126.11,-887.6 126.11,-881.6 126.11,-881.6 126.11,-822.8 126.11,-822.8 126.11,-816.8 132.11,-810.8 138.11,-810.8 138.11,-810.8 468.95,-810.8 468.95,-810.8 474.95,-810.8 480.95,-816.8 480.95,-822.8 480.95,-822.8 480.95,-881.6 480.95,-881.6 480.95,-887.6 474.95,-893.6 468.95,-893.6"/>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-867.5" font-family="Arial" font-size="17.00" fill="#18324f">Inicio de sesión</text>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-847.1" font-family="Arial" font-size="17.00" fill="#18324f">Correo + contraseña</text>
+<text xml:space="preserve" text-anchor="middle" x="303.53" y="-826.7" font-family="Arial" font-size="17.00" fill="#18324f">Límite de intentos · bcrypt · cuenta activa</text>
+</g>
+<!-- register&#45;&gt;login -->
+<g id="edge1" class="edge">
+<title>register&#45;&gt;login</title>
+<path fill="none" stroke="#667d99" d="M303.53,-942.29C303.53,-929.84 303.53,-916.01 303.53,-903.04"/>
+<polygon fill="#667d99" stroke="#667d99" points="306.33,-903.28 303.53,-895.28 300.73,-903.28 306.33,-903.28"/>
+</g>
+<!-- session -->
+<g id="node3" class="node">
+<title>session</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M339.06,-747.2C339.06,-747.2 12,-747.2 12,-747.2 6,-747.2 0,-741.2 0,-735.2 0,-735.2 0,-656 0,-656 0,-650 6,-644 12,-644 12,-644 339.06,-644 339.06,-644 345.06,-644 351.06,-650 351.06,-656 351.06,-656 351.06,-735.2 351.06,-735.2 351.06,-741.2 345.06,-747.2 339.06,-747.2"/>
+<text xml:space="preserve" text-anchor="middle" x="175.53" y="-721.1" font-family="Arial" font-size="17.00" fill="#18324f">Sesión propia</text>
+<text xml:space="preserve" text-anchor="middle" x="175.53" y="-700.7" font-family="Arial" font-size="17.00" fill="#18324f">Session en PostgreSQL + JWT firmado</text>
+<text xml:space="preserve" text-anchor="middle" x="175.53" y="-680.3" font-family="Arial" font-size="17.00" fill="#18324f">Cookie HttpOnly · SameSite=Lax</text>
+<text xml:space="preserve" text-anchor="middle" x="175.53" y="-659.9" font-family="Arial" font-size="17.00" fill="#18324f">Secure en producción · límite por usuario</text>
+</g>
+<!-- login&#45;&gt;session -->
+<g id="edge2" class="edge">
+<title>login&#45;&gt;session</title>
+<path fill="none" stroke="#667d99" d="M269.9,-810.58C255.84,-793.6 239.24,-773.55 223.91,-755.03"/>
+<polygon fill="#667d99" stroke="#667d99" points="226.1,-753.29 218.84,-748.91 221.79,-756.86 226.1,-753.29"/>
+<text xml:space="preserve" text-anchor="middle" x="307.17" y="-775.1" font-family="Arial" font-size="13.00" fill="#435974">Credenciales válidas</text>
+</g>
+<!-- reset -->
+<g id="node7" class="node">
+<title>reset</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M601.8,-620C601.8,-620 265.26,-620 265.26,-620 259.26,-620 253.26,-614 253.26,-608 253.26,-608 253.26,-549.2 253.26,-549.2 253.26,-543.2 259.26,-537.2 265.26,-537.2 265.26,-537.2 601.8,-537.2 601.8,-537.2 607.8,-537.2 613.8,-543.2 613.8,-549.2 613.8,-549.2 613.8,-608 613.8,-608 613.8,-614 607.8,-620 601.8,-620"/>
+<text xml:space="preserve" text-anchor="middle" x="433.53" y="-593.9" font-family="Arial" font-size="17.00" fill="#18324f">Recuperación de contraseña</text>
+<text xml:space="preserve" text-anchor="middle" x="433.53" y="-573.5" font-family="Arial" font-size="17.00" fill="#18324f">SMTP + PasswordToken</text>
+<text xml:space="preserve" text-anchor="middle" x="433.53" y="-553.1" font-family="Arial" font-size="17.00" fill="#18324f">Hash del token · vencimiento · un solo uso</text>
+</g>
+<!-- login&#45;&gt;reset -->
+<g id="edge6" class="edge">
+<title>login&#45;&gt;reset</title>
+<path fill="none" stroke="#667d99" d="M357.3,-810.51C364.52,-803.24 371.25,-795.26 376.53,-786.8 406.72,-738.45 421.18,-674.01 427.93,-629.9"/>
+<polygon fill="#667d99" stroke="#667d99" points="430.69,-630.36 429.07,-622.04 425.15,-629.55 430.69,-630.36"/>
+<text xml:space="preserve" text-anchor="middle" x="444.4" y="-775.1" font-family="Arial" font-size="13.00" fill="#435974">Contraseña olvidada</text>
+</g>
+<!-- auth -->
+<g id="node4" class="node">
+<title>auth</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M335.2,-513.2C335.2,-513.2 21.86,-513.2 21.86,-513.2 15.86,-513.2 9.86,-507.2 9.86,-501.2 9.86,-501.2 9.86,-422 9.86,-422 9.86,-416 15.86,-410 21.86,-410 21.86,-410 335.2,-410 335.2,-410 341.2,-410 347.2,-416 347.2,-422 347.2,-422 347.2,-501.2 347.2,-501.2 347.2,-507.2 341.2,-513.2 335.2,-513.2"/>
+<text xml:space="preserve" text-anchor="middle" x="178.53" y="-487.1" font-family="Arial" font-size="17.00" fill="#18324f">Cada petición protegida</text>
+<text xml:space="preserve" text-anchor="middle" x="178.53" y="-466.7" font-family="Arial" font-size="17.00" fill="#18324f">Firma y vencimiento del JWT</text>
+<text xml:space="preserve" text-anchor="middle" x="178.53" y="-446.3" font-family="Arial" font-size="17.00" fill="#18324f">Session vigente y no revocada</text>
+<text xml:space="preserve" text-anchor="middle" x="178.53" y="-425.9" font-family="Arial" font-size="17.00" fill="#18324f">User activo + rol y organización actuales</text>
+</g>
+<!-- session&#45;&gt;auth -->
+<g id="edge3" class="edge">
+<title>session&#45;&gt;auth</title>
+<path fill="none" stroke="#667d99" d="M144.32,-643.74C140.82,-636.03 137.8,-627.97 135.81,-620 126.9,-584.3 126.35,-572.76 135.81,-537.2 137.16,-532.12 138.95,-527.02 141.03,-522.01"/>
+<polygon fill="#667d99" stroke="#667d99" points="143.43,-523.5 144.16,-515.06 138.32,-521.21 143.43,-523.5"/>
+<text xml:space="preserve" text-anchor="middle" x="185.67" y="-574.7" font-family="Arial" font-size="13.00" fill="#435974">Cookie de sesión</text>
+</g>
+<!-- permissions -->
+<g id="node5" class="node">
+<title>permissions</title>
+<path fill="#f1ecfb" stroke="#9db0c8" stroke-width="1.2" d="M338.98,-361C338.98,-361 60.08,-361 60.08,-361 54.08,-361 48.08,-355 48.08,-349 48.08,-349 48.08,-269.8 48.08,-269.8 48.08,-263.8 54.08,-257.8 60.08,-257.8 60.08,-257.8 338.98,-257.8 338.98,-257.8 344.98,-257.8 350.98,-263.8 350.98,-269.8 350.98,-269.8 350.98,-349 350.98,-349 350.98,-355 344.98,-361 338.98,-361"/>
+<text xml:space="preserve" text-anchor="middle" x="199.53" y="-334.9" font-family="Arial" font-size="17.00" fill="#18324f">Permiso y alcance</text>
+<text xml:space="preserve" text-anchor="middle" x="199.53" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">Permiso según método y ruta</text>
+<text xml:space="preserve" text-anchor="middle" x="199.53" y="-294.1" font-family="Arial" font-size="17.00" fill="#18324f">OWN / ORGANIZATION / GLOBAL</text>
+<text xml:space="preserve" text-anchor="middle" x="199.53" y="-273.7" font-family="Arial" font-size="17.00" fill="#18324f">Audiencia y condiciones del recurso</text>
+</g>
+<!-- auth&#45;&gt;permissions -->
+<g id="edge4" class="edge">
+<title>auth&#45;&gt;permissions</title>
+<path fill="none" stroke="#667d99" d="M185.64,-409.75C187.39,-397.22 189.29,-383.67 191.09,-370.74"/>
+<polygon fill="#667d99" stroke="#667d99" points="193.85,-371.26 192.18,-362.95 188.3,-370.49 193.85,-371.26"/>
+</g>
+<!-- resource -->
+<g id="node6" class="node">
+<title>resource</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M339.26,-208.8C339.26,-208.8 105.8,-208.8 105.8,-208.8 99.8,-208.8 93.8,-202.8 93.8,-196.8 93.8,-196.8 93.8,-158.4 93.8,-158.4 93.8,-152.4 99.8,-146.4 105.8,-146.4 105.8,-146.4 339.26,-146.4 339.26,-146.4 345.26,-146.4 351.26,-152.4 351.26,-158.4 351.26,-158.4 351.26,-196.8 351.26,-196.8 351.26,-202.8 345.26,-208.8 339.26,-208.8"/>
+<text xml:space="preserve" text-anchor="middle" x="222.53" y="-182.7" font-family="Arial" font-size="17.00" fill="#18324f">Operación autorizada</text>
+<text xml:space="preserve" text-anchor="middle" x="222.53" y="-162.3" font-family="Arial" font-size="17.00" fill="#18324f">Handler → servicios → Prisma</text>
+</g>
+<!-- permissions&#45;&gt;resource -->
+<g id="edge5" class="edge">
+<title>permissions&#45;&gt;resource</title>
+<path fill="none" stroke="#667d99" d="M208.55,-257.47C210.86,-244.45 213.31,-230.65 215.5,-218.29"/>
+<polygon fill="#667d99" stroke="#667d99" points="218.21,-219.01 216.85,-210.65 212.7,-218.04 218.21,-219.01"/>
+</g>
+<!-- revoke -->
+<g id="node8" class="node">
+<title>revoke</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M440.08,-82.8C440.08,-82.8 198.98,-82.8 198.98,-82.8 192.98,-82.8 186.98,-76.8 186.98,-70.8 186.98,-70.8 186.98,-12 186.98,-12 186.98,-6 192.98,0 198.98,0 198.98,0 440.08,0 440.08,0 446.08,0 452.08,-6 452.08,-12 452.08,-12 452.08,-70.8 452.08,-70.8 452.08,-76.8 446.08,-82.8 440.08,-82.8"/>
+<text xml:space="preserve" text-anchor="middle" x="319.53" y="-56.7" font-family="Arial" font-size="17.00" fill="#18324f">Revocación</text>
+<text xml:space="preserve" text-anchor="middle" x="319.53" y="-36.3" font-family="Arial" font-size="17.00" fill="#18324f">Logout / cambio de contraseña</text>
+<text xml:space="preserve" text-anchor="middle" x="319.53" y="-15.9" font-family="Arial" font-size="17.00" fill="#18324f">Desactivación de cuenta</text>
+</g>
+<!-- resource&#45;&gt;revoke -->
+<g id="edge8" class="edge">
+<title>resource&#45;&gt;revoke</title>
+<path fill="none" stroke="#667d99" d="M244.78,-145.81C256.53,-129.56 271.22,-109.24 284.45,-90.93"/>
+<polygon fill="#667d99" stroke="#667d99" points="286.72,-92.57 289.14,-84.45 282.18,-89.29 286.72,-92.57"/>
+<text xml:space="preserve" text-anchor="middle" x="318.36" y="-110.7" font-family="Arial" font-size="13.00" fill="#435974">Cierre de sesión</text>
+</g>
+<!-- reset&#45;&gt;revoke -->
+<g id="edge7" class="edge">
+<title>reset&#45;&gt;revoke</title>
+<path fill="none" stroke="#667d99" d="M428.16,-536.94C423.51,-498.21 417.53,-438.24 417.53,-386 417.53,-386 417.53,-386 417.53,-176.6 417.53,-143.65 398.02,-113.38 376.41,-89.97"/>
+<polygon fill="#667d99" stroke="#667d99" points="378.57,-88.17 371.01,-84.33 374.52,-92.05 378.57,-88.17"/>
+</g>
+</g>
+</svg>
+<text x="35" y="1262" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuentes: routes/auth.routes.js, middleware/auth.js, middleware/permissions.js y lib/permissions.js</text></svg>

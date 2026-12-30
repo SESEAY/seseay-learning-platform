@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1547" viewBox="0 0 1200 1547"><rect width="100%" height="100%" fill="#fff"/><rect width="12" height="95" x="35" y="28" rx="4" fill="#1f4e79"/><text x="66" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324f">Aprendizaje · Desde el curso hasta el certificado</text><text x="66" y="98" font-family="Arial,sans-serif" font-size="17" fill="#546b85">Flujo funcional resumido; la API comprueba permisos y audiencia en cada operación</text><line x1="35" y1="128" x2="1165" y2="128" stroke="#d8e1ec"/><svg x="113.5" y="145" width="973" height="1337" viewBox="0 0 973 1337">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1311.8)">
+<title>G</title>
+<!-- author -->
+<g id="node1" class="node">
+<title>author</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M769.48,-1286.6C769.48,-1286.6 444.37,-1286.6 444.37,-1286.6 438.37,-1286.6 432.37,-1280.6 432.37,-1274.6 432.37,-1274.6 432.37,-1215.8 432.37,-1215.8 432.37,-1209.8 438.37,-1203.8 444.37,-1203.8 444.37,-1203.8 769.48,-1203.8 769.48,-1203.8 775.48,-1203.8 781.48,-1209.8 781.48,-1215.8 781.48,-1215.8 781.48,-1274.6 781.48,-1274.6 781.48,-1280.6 775.48,-1286.6 769.48,-1286.6"/>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1260.5" font-family="Arial" font-size="17.00" fill="#18324f">Autoría del curso</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1240.1" font-family="Arial" font-size="17.00" fill="#18324f">Course → CourseBlock → Topic → Activity</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1219.7" font-family="Arial" font-size="17.00" fill="#18324f">Audiencia: rol, organización o usuarios</text>
+</g>
+<!-- publish -->
+<g id="node2" class="node">
+<title>publish</title>
+<path fill="#eaf2fc" stroke="#9db0c8" stroke-width="1.2" d="M772.12,-1154.8C772.12,-1154.8 441.74,-1154.8 441.74,-1154.8 435.74,-1154.8 429.74,-1148.8 429.74,-1142.8 429.74,-1142.8 429.74,-1104.4 429.74,-1104.4 429.74,-1098.4 435.74,-1092.4 441.74,-1092.4 441.74,-1092.4 772.12,-1092.4 772.12,-1092.4 778.12,-1092.4 784.12,-1098.4 784.12,-1104.4 784.12,-1104.4 784.12,-1142.8 784.12,-1142.8 784.12,-1148.8 778.12,-1154.8 772.12,-1154.8"/>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1128.7" font-family="Arial" font-size="17.00" fill="#18324f">Publicación y catálogo</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1108.3" font-family="Arial" font-size="17.00" fill="#18324f">Curso PUBLISHED + audiencia autorizada</text>
+</g>
+<!-- author&#45;&gt;publish -->
+<g id="edge1" class="edge">
+<title>author&#45;&gt;publish</title>
+<path fill="none" stroke="#667d99" d="M606.93,-1203.37C606.93,-1190.76 606.93,-1176.88 606.93,-1164.34"/>
+<polygon fill="#667d99" stroke="#667d99" points="609.73,-1164.56 606.93,-1156.56 604.13,-1164.56 609.73,-1164.56"/>
+</g>
+<!-- enroll -->
+<g id="node3" class="node">
+<title>enroll</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M814.37,-1043.4C814.37,-1043.4 399.49,-1043.4 399.49,-1043.4 393.49,-1043.4 387.49,-1037.4 387.49,-1031.4 387.49,-1031.4 387.49,-972.6 387.49,-972.6 387.49,-966.6 393.49,-960.6 399.49,-960.6 399.49,-960.6 814.37,-960.6 814.37,-960.6 820.37,-960.6 826.37,-966.6 826.37,-972.6 826.37,-972.6 826.37,-1031.4 826.37,-1031.4 826.37,-1037.4 820.37,-1043.4 814.37,-1043.4"/>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-1017.3" font-family="Arial" font-size="17.00" fill="#18324f">Inscripción</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-996.9" font-family="Arial" font-size="17.00" fill="#18324f">Enrollment + CourseProgress</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-976.5" font-family="Arial" font-size="17.00" fill="#18324f">ActivityProgress: primera AVAILABLE; resto LOCKED</text>
+</g>
+<!-- publish&#45;&gt;enroll -->
+<g id="edge2" class="edge">
+<title>publish&#45;&gt;enroll</title>
+<path fill="none" stroke="#667d99" d="M606.93,-1091.8C606.93,-1079.99 606.93,-1066.2 606.93,-1053.05"/>
+<polygon fill="#667d99" stroke="#667d99" points="609.73,-1053.13 606.93,-1045.14 604.13,-1053.14 609.73,-1053.13"/>
+</g>
+<!-- activity -->
+<g id="node4" class="node">
+<title>activity</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M771.88,-911.6C771.88,-911.6 441.98,-911.6 441.98,-911.6 435.98,-911.6 429.98,-905.6 429.98,-899.6 429.98,-899.6 429.98,-840.8 429.98,-840.8 429.98,-834.8 435.98,-828.8 441.98,-828.8 441.98,-828.8 771.88,-828.8 771.88,-828.8 777.88,-828.8 783.88,-834.8 783.88,-840.8 783.88,-840.8 783.88,-899.6 783.88,-899.6 783.88,-905.6 777.88,-911.6 771.88,-911.6"/>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-885.5" font-family="Arial" font-size="17.00" fill="#18324f">Participación</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-865.1" font-family="Arial" font-size="17.00" fill="#18324f">Tiempo de lectura · reproducción de video</text>
+<text xml:space="preserve" text-anchor="middle" x="606.93" y="-844.7" font-family="Arial" font-size="17.00" fill="#18324f">Confirmaciones · módulos · respuestas</text>
+</g>
+<!-- enroll&#45;&gt;activity -->
+<g id="edge3" class="edge">
+<title>enroll&#45;&gt;activity</title>
+<path fill="none" stroke="#667d99" d="M606.93,-960.29C606.93,-947.84 606.93,-934.01 606.93,-921.04"/>
+<polygon fill="#667d99" stroke="#667d99" points="609.73,-921.28 606.93,-913.28 604.13,-921.28 609.73,-921.28"/>
+</g>
+<!-- attempt -->
+<g id="node5" class="node">
+<title>attempt</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M617.94,-765.2C617.94,-765.2 341.92,-765.2 341.92,-765.2 335.92,-765.2 329.92,-759.2 329.92,-753.2 329.92,-753.2 329.92,-714.8 329.92,-714.8 329.92,-708.8 335.92,-702.8 341.92,-702.8 341.92,-702.8 617.94,-702.8 617.94,-702.8 623.94,-702.8 629.94,-708.8 629.94,-714.8 629.94,-714.8 629.94,-753.2 629.94,-753.2 629.94,-759.2 623.94,-765.2 617.94,-765.2"/>
+<text xml:space="preserve" text-anchor="middle" x="479.93" y="-739.1" font-family="Arial" font-size="17.00" fill="#18324f">Intento de evaluación</text>
+<text xml:space="preserve" text-anchor="middle" x="479.93" y="-718.7" font-family="Arial" font-size="17.00" fill="#18324f">ActivityAttempt · número de intento</text>
+</g>
+<!-- activity&#45;&gt;attempt -->
+<g id="edge4" class="edge">
+<title>activity&#45;&gt;attempt</title>
+<path fill="none" stroke="#667d99" d="M551.56,-828.34C542.89,-820.93 534.34,-812.95 526.86,-804.8 518.2,-795.37 509.97,-784.22 502.89,-773.62"/>
+<polygon fill="#667d99" stroke="#667d99" points="505.25,-772.11 498.54,-766.94 500.56,-775.17 505.25,-772.11"/>
+<text xml:space="preserve" text-anchor="middle" x="591.89" y="-793.1" font-family="Arial" font-size="13.00" fill="#435974">Si requiere respuestas</text>
+</g>
+<!-- grade -->
+<g id="node8" class="node">
+<title>grade</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M662.11,-527.8C662.11,-527.8 323.75,-527.8 323.75,-527.8 317.75,-527.8 311.75,-521.8 311.75,-515.8 311.75,-515.8 311.75,-457 311.75,-457 311.75,-451 317.75,-445 323.75,-445 323.75,-445 662.11,-445 662.11,-445 668.11,-445 674.11,-451 674.11,-457 674.11,-457 674.11,-515.8 674.11,-515.8 674.11,-521.8 668.11,-527.8 662.11,-527.8"/>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-501.7" font-family="Arial" font-size="17.00" fill="#18324f">Resultados y progreso</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-481.3" font-family="Arial" font-size="17.00" fill="#18324f">Grade + ActivityProgress + CourseProgress</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-460.9" font-family="Arial" font-size="17.00" fill="#18324f">Desbloqueo secuencial · nota final</text>
+</g>
+<!-- activity&#45;&gt;grade -->
+<g id="edge9" class="edge">
+<title>activity&#45;&gt;grade</title>
+<path fill="none" stroke="#667d99" d="M648.91,-828.31C654.23,-821.01 658.88,-813.08 661.93,-804.8 664.72,-797.23 683.62,-634.14 647.93,-576.8 637.18,-559.53 621.79,-545.25 604.84,-533.55"/>
+<polygon fill="#667d99" stroke="#667d99" points="606.44,-531.25 598.22,-529.19 603.36,-535.93 606.44,-531.25"/>
+<text xml:space="preserve" text-anchor="middle" x="734.04" y="-667.1" font-family="Arial" font-size="13.00" fill="#435974">Contenido completado</text>
+</g>
+<!-- auto -->
+<g id="node6" class="node">
+<title>auto</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M307.86,-639.2C307.86,-639.2 12,-639.2 12,-639.2 6,-639.2 0,-633.2 0,-627.2 0,-627.2 0,-588.8 0,-588.8 0,-582.8 6,-576.8 12,-576.8 12,-576.8 307.86,-576.8 307.86,-576.8 313.86,-576.8 319.86,-582.8 319.86,-588.8 319.86,-588.8 319.86,-627.2 319.86,-627.2 319.86,-633.2 313.86,-639.2 307.86,-639.2"/>
+<text xml:space="preserve" text-anchor="middle" x="159.93" y="-613.1" font-family="Arial" font-size="17.00" fill="#18324f">Calificación automática</text>
+<text xml:space="preserve" text-anchor="middle" x="159.93" y="-592.7" font-family="Arial" font-size="17.00" fill="#18324f">Cuestionarios y ejercicios compatibles</text>
+</g>
+<!-- attempt&#45;&gt;auto -->
+<g id="edge5" class="edge">
+<title>attempt&#45;&gt;auto</title>
+<path fill="none" stroke="#667d99" d="M400.83,-702.35C354.48,-684.39 295.84,-661.67 248.03,-643.14"/>
+<polygon fill="#667d99" stroke="#667d99" points="249.11,-640.56 240.64,-640.28 247.09,-645.78 249.11,-640.56"/>
+<text xml:space="preserve" text-anchor="middle" x="403.75" y="-667.1" font-family="Arial" font-size="13.00" fill="#435974">Ejercicios automáticos</text>
+</g>
+<!-- manual -->
+<g id="node7" class="node">
+<title>manual</title>
+<path fill="#f1ecfb" stroke="#9db0c8" stroke-width="1.2" d="M618.21,-639.2C618.21,-639.2 367.65,-639.2 367.65,-639.2 361.65,-639.2 355.65,-633.2 355.65,-627.2 355.65,-627.2 355.65,-588.8 355.65,-588.8 355.65,-582.8 361.65,-576.8 367.65,-576.8 367.65,-576.8 618.21,-576.8 618.21,-576.8 624.21,-576.8 630.21,-582.8 630.21,-588.8 630.21,-588.8 630.21,-627.2 630.21,-627.2 630.21,-633.2 624.21,-639.2 618.21,-639.2"/>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-613.1" font-family="Arial" font-size="17.00" fill="#18324f">Revisión docente</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-592.7" font-family="Arial" font-size="17.00" fill="#18324f">Entregas pendientes de revisión</text>
+</g>
+<!-- attempt&#45;&gt;manual -->
+<g id="edge6" class="edge">
+<title>attempt&#45;&gt;manual</title>
+<path fill="none" stroke="#667d99" d="M483.14,-702.35C484.83,-686.25 486.92,-666.33 488.73,-649.03"/>
+<polygon fill="#667d99" stroke="#667d99" points="491.5,-649.48 489.55,-641.23 485.93,-648.9 491.5,-649.48"/>
+<text xml:space="preserve" text-anchor="middle" x="541.4" y="-667.1" font-family="Arial" font-size="13.00" fill="#435974">Revisión requerida</text>
+</g>
+<!-- auto&#45;&gt;grade -->
+<g id="edge7" class="edge">
+<title>auto&#45;&gt;grade</title>
+<path fill="none" stroke="#667d99" d="M245.68,-576.2C283.56,-562.6 328.78,-546.36 370.13,-531.5"/>
+<polygon fill="#667d99" stroke="#667d99" points="370.89,-534.21 377.47,-528.87 369,-528.94 370.89,-534.21"/>
+</g>
+<!-- manual&#45;&gt;grade -->
+<g id="edge8" class="edge">
+<title>manual&#45;&gt;grade</title>
+<path fill="none" stroke="#667d99" d="M492.93,-576.2C492.93,-564.39 492.93,-550.6 492.93,-537.45"/>
+<polygon fill="#667d99" stroke="#667d99" points="495.73,-537.53 492.93,-529.54 490.13,-537.54 495.73,-537.53"/>
+</g>
+<!-- grade&#45;&gt;activity -->
+<g id="edge10" class="edge">
+<title>grade&#45;&gt;activity</title>
+<path fill="none" stroke="#667d99" stroke-dasharray="5,2" d="M640.13,-528.29C705.27,-554.96 774.59,-597.42 807.93,-663.2 840.93,-728.3 770.84,-786.17 704.55,-823.87"/>
+<polygon fill="#667d99" stroke="#667d99" points="703.44,-821.29 697.82,-827.63 706.17,-826.18 703.44,-821.29"/>
+<text xml:space="preserve" text-anchor="middle" x="868.18" y="-667.1" font-family="Arial" font-size="13.00" fill="#435974">Siguiente actividad</text>
+</g>
+<!-- check -->
+<g id="node9" class="node">
+<title>check</title>
+<path fill="#eaf6ef" stroke="#9db0c8" stroke-width="1.2" d="M632.61,-381.4C632.61,-381.4 353.25,-381.4 353.25,-381.4 347.25,-381.4 341.25,-375.4 341.25,-369.4 341.25,-369.4 341.25,-290.2 341.25,-290.2 341.25,-284.2 347.25,-278.2 353.25,-278.2 353.25,-278.2 632.61,-278.2 632.61,-278.2 638.61,-278.2 644.61,-284.2 644.61,-290.2 644.61,-290.2 644.61,-369.4 644.61,-369.4 644.61,-375.4 638.61,-381.4 632.61,-381.4"/>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-355.3" font-family="Arial" font-size="17.00" fill="#18324f">Requisitos para emitir</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-334.9" font-family="Arial" font-size="17.00" fill="#18324f">Progreso 100 % + aprobado</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-314.5" font-family="Arial" font-size="17.00" fill="#18324f">Nota mínima + plantilla configurada</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-294.1" font-family="Arial" font-size="17.00" fill="#18324f">Certificado previo no revocado</text>
+</g>
+<!-- grade&#45;&gt;check -->
+<g id="edge11" class="edge">
+<title>grade&#45;&gt;check</title>
+<path fill="none" stroke="#667d99" d="M492.93,-444.78C492.93,-428.4 492.93,-409.16 492.93,-391.2"/>
+<polygon fill="#667d99" stroke="#667d99" points="495.73,-391.46 492.93,-383.46 490.13,-391.46 495.73,-391.46"/>
+<text xml:space="preserve" text-anchor="middle" x="545.68" y="-409.3" font-family="Arial" font-size="13.00" fill="#435974">Curso completado</text>
+</g>
+<!-- cert -->
+<g id="node10" class="node">
+<title>cert</title>
+<path fill="#fff4dc" stroke="#9db0c8" stroke-width="1.2" d="M667.33,-214.6C667.33,-214.6 318.52,-214.6 318.52,-214.6 312.52,-214.6 306.52,-208.6 306.52,-202.6 306.52,-202.6 306.52,-143.8 306.52,-143.8 306.52,-137.8 312.52,-131.8 318.52,-131.8 318.52,-131.8 667.33,-131.8 667.33,-131.8 673.33,-131.8 679.33,-137.8 679.33,-143.8 679.33,-143.8 679.33,-202.6 679.33,-202.6 679.33,-208.6 673.33,-214.6 667.33,-214.6"/>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-188.5" font-family="Arial" font-size="17.00" fill="#18324f">Certificado</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-168.1" font-family="Arial" font-size="17.00" fill="#18324f">Una emisión por Enrollment</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-147.7" font-family="Arial" font-size="17.00" fill="#18324f">Datos y plantilla conservados como snapshot</text>
+</g>
+<!-- check&#45;&gt;cert -->
+<g id="edge12" class="edge">
+<title>check&#45;&gt;cert</title>
+<path fill="none" stroke="#667d99" d="M492.93,-277.75C492.93,-260.61 492.93,-241.51 492.93,-224.43"/>
+<polygon fill="#667d99" stroke="#667d99" points="495.73,-224.69 492.93,-216.69 490.13,-224.69 495.73,-224.69"/>
+<text xml:space="preserve" text-anchor="middle" x="550.73" y="-242.5" font-family="Arial" font-size="13.00" fill="#435974">Solicitud de emisión</text>
+</g>
+<!-- public -->
+<g id="node11" class="node">
+<title>public</title>
+<path fill="#f2f5f9" stroke="#9db0c8" stroke-width="1.2" d="M630.96,-82.8C630.96,-82.8 354.9,-82.8 354.9,-82.8 348.9,-82.8 342.9,-76.8 342.9,-70.8 342.9,-70.8 342.9,-12 342.9,-12 342.9,-6 348.9,0 354.9,0 354.9,0 630.96,0 630.96,0 636.96,0 642.96,-6 642.96,-12 642.96,-12 642.96,-70.8 642.96,-70.8 642.96,-76.8 636.96,-82.8 630.96,-82.8"/>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-56.7" font-family="Arial" font-size="17.00" fill="#18324f">Verificación pública</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-36.3" font-family="Arial" font-size="17.00" fill="#18324f">/api/certificates/verify/:certificateId</text>
+<text xml:space="preserve" text-anchor="middle" x="492.93" y="-15.9" font-family="Arial" font-size="17.00" fill="#18324f">Consulta del certificado y su estado</text>
+</g>
+<!-- cert&#45;&gt;public -->
+<g id="edge13" class="edge">
+<title>cert&#45;&gt;public</title>
+<path fill="none" stroke="#667d99" d="M492.93,-131.49C492.93,-119.04 492.93,-105.21 492.93,-92.24"/>
+<polygon fill="#667d99" stroke="#667d99" points="495.73,-92.48 492.93,-84.48 490.13,-92.48 495.73,-92.48"/>
+</g>
+</g>
+</svg>
+<text x="35" y="1523" font-family="Arial,sans-serif" font-size="13" fill="#546b85">Fuentes: services/learning.service.js, certificate.service.js y routes/progress.routes.js</text></svg>

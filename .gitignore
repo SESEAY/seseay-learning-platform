@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.DS_Store
+*.log
+test-results/
+playwright-report/
+playwright-artifacts/
+frontend/.vite/
+backend/prisma/dev.db
+.idea/
+playwright-authorization-report/
+coverage/
+.scannerwork/
