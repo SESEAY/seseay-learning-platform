@@ -52,6 +52,27 @@ it("dirige a cada usuario a una pantalla que su rol permite abrir", () => {
   expect(can({ role: "custom", permissions: ["learning.view"] }, "settings.edit")).toBe(false);
 });
 
+it("convierte la respuesta modular de una actividad en bloques editables", async () => {
+  const { formFromActivity } = await import("../../frontend/src/components/course-builder/StudentActivityEditor.jsx");
+  const form = formFromActivity({
+    id: "432978e8-8eb5-4c10-9137-df77cd89e3de",
+    title: "Objetivos específicos",
+    instructions: null,
+    type: "COMPOSITE",
+    content: {
+      modules: [
+        { id: "read-1", type: "READING", title: "", content: { body: "Primer texto completo" }, minimumReadSeconds: 30 },
+        { id: "read-2", type: "READING", title: "Introducción", content: { body: "Segundo texto completo" }, minimumReadSeconds: 30 }
+      ]
+    }
+  });
+
+  expect(form.title).toBe("Objetivos específicos");
+  expect(form.modules).toHaveLength(2);
+  expect(form.modules[0]).toMatchObject({ id: "read-1", type: "READING", readingBody: "Primer texto completo" });
+  expect(form.modules[1]).toMatchObject({ id: "read-2", title: "Introducción", readingBody: "Segundo texto completo" });
+});
+
 it.each([
   ["checkbox", "valueMissing", "Marca esta casilla para continuar."],
   ["select-one", "valueMissing", "Selecciona una opción."],

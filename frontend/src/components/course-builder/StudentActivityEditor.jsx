@@ -77,7 +77,7 @@ function emptyModule(type) {
   return { ...emptyForm(type), id: moduleId(), title: "" };
 }
 
-function formFromActivity(activity, preserveSingleType = false) {
+export function formFromActivity(activity, preserveSingleType = false) {
   if (!preserveSingleType && activity.type !== "COMPOSITE" && MODULAR_TYPES.some((item) => item.type === activity.type)) {
     const module = {
       ...formFromActivity(activity, true),
